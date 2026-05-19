@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Lim</title>
+<link rel="manifest" href="/manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Lim">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@200;300;400&family=ZCOOL+XiaoWei&family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@200;300;400&display=swap" rel="stylesheet">
+<style>
+/* ── Themes ── */
+:root {
+  --accent:   #8bbcf5;
+  --accent2:  #a89fd4;
+  --text:     #dce6f8;
+  --text-dim: #6070a0;
+  --card-bg:  rgba(8, 12, 42, 0.52);
+  --card-bd:  rgba(140,180,255,0.12);
+  --bubble-u: rgba(100,150,240,0.15);
+  --bubble-l: rgba(255,255,255,0.07);
+  --input-bg: rgba(140,180,255,0.08);
+  --glow:     rgba(120,170,245,0.25);
+  --glow2:    rgba(140,120,220,0.2);
+}
+[data-theme="warm"] {
+  --accent:   #7a4a10;
+  --accent2:  #9b6020;
+  --text:     #4d2712;
+  --text-dim: #8a5c30;
+  --card-bg:  rgba(248, 238, 218, 0.50);
+  --card-bd:  rgba(140, 90, 30, 0.18);
+  --bubble-u: rgba(180, 120, 40, 0.12);
+  --bubble-l: rgba(250, 240, 220, 0.75);
+  --input-bg: rgba(240, 225, 195, 0.6);
+  --glow:     rgba(140, 90, 30, 0.2);
+  --glow2:    rgba(160, 100, 30, 0.15);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  min-height: 100%;
+  overflow-y: auto;
+  font-family: 'Noto Serif SC', 'PingFang SC', serif;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #06081a;
+  transition: background 0.8s ease, color 0.6s ease;
+}
+[data-theme="warm"] body { background: #f0e4cc; }
+
+/* ── Backgrounds ── */
+#bg-layer {
+  position: fixed; inset: 0; z-index: 0;
+  overflow: hidden;
+}
+#bg-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: opacity 0.9s ease;
+}
+[data-theme="warm"] #bg-img { opacity: 0; }
+
+#bg-warm {
+  position: fixed; inset: 0; z-index: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.9s ease;
+  overflow: hidden;
+}
+[data-theme="warm"] #bg-warm { opacity: 1; }
+#bg-warm img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+#bg-overlay {
+  position: fixed; inset: 0; z-index: 1;
+  background: rgba(4, 6, 18, 0.28);
+  pointer-events: none;
+  transition: background 0.8s ease;
+}
+#stars-canvas {
+  position: fixed; inset: 0; z-index: 2;
+  pointer-events: none;
+}
+
+/* ── Warm bakery decorations ── */
+#warm-mark {
+  position: fixed;
+  bottom: 28%; left: 50%;
+  transform: translateX(-50%);
+  z-index: 2; pointer-events: none;
+  font-size: 10px; letter-spacing: 0.25em;
+  color: rgba(210,165,80,0.18);
+  font-weight: 200; white-space: nowrap;
+  opacity: 0; transition: opacity 0.9s ease;
+}
+[data-theme="warm"] #warm-mark { opacity: 1; }
+
+.warm-deco {
+  position: fixed; z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+  color: rgba(100,60,20,0.25);
+}
+[data-theme="warm"] .warm-deco { opacity: 1; }
+
+/* ── Star deco ── */
+.star-deco {
+  position: fixed; color: var(--accent);
+  font-size: 11px; opacity: 0.3;
+  animation: star-pulse 3s ease-in-out infinite;
+  z-index: 3; pointer-events: none;
+  transition: color 0.6s;
+}
+[data-theme="warm"] .star-deco { color: #8a5020; opacity: 0.4; }
+@keyframes star-pulse { 0%,100%{opacity:0.15;transform:scale(1)} 50%{opacity:0.45;transform:scale(1.12)} }
+
+/* ── Labels / buttons ── */
+#lim-label {
+  position: fixed; top: 14px; left: 16px; z-index: 300;
+  font-size: 11px; letter-spacing: 0.3em; font-weight: 200;
+  color: rgba(220,230,255,0.5); text-transform: lowercase;
+}
+#theme-btn {
+  position: fixed; top: 10px; right: 12px; z-index: 300;
+  background: var(--card-bg);
+  border: 1px solid var(--card-bd);
+  border-radius: 20px; padding: 5px 10px;
+  font-size: 10px; color: var(--text-dim);
+  cursor: pointer; letter-spacing: 0.1em;
+  font-family: inherit; font-weight: 300;
+  backdrop-filter: blur(10px);
+  transition: all 0.2s;
+}
+#theme-btn:hover { border-color: var(--accent); color: var(--accent); }
+[data-theme="warm"] #theme-btn { color: #7a4a10; }
+
+#font-btn {
+  position: fixed; top: 44px; right: 12px; z-index: 300;
+  background: var(--card-bg);
+  border: 1px solid var(--card-bd);
+  border-radius: 20px; padding: 5px 10px;
+  font-size: 10px; color: var(--text-dim);
+  cursor: pointer; letter-spacing: 0.1em;
+  font-family: inherit; font-weight: 300;
+  backdrop-filter: blur(10px);
+  transition: all 0.2s;
+}
+#font-btn:hover { border-color: var(--accent); color: var(--accent); }
+[data-theme="warm"] #font-btn { color: #7a4a10; }
+
+#font-label {
+  position: fixed; top: 44px; right: 68px; z-index: 300;
+  font-size: 10px; color: var(--text-dim);
+  letter-spacing: 0.06em; font-weight: 200;
+  display: flex; align-items: center;
+  backdrop-filter: blur(10px);
+}
+[data-theme="warm"] #font-label { color: #8a5c30; }
+
+/* ── App container ── */
+#app {
+  position: relative; z-index: 10;
+  width: 100%; max-width: 430px;
+  min-height: 100dvh;
+  display: flex; flex-direction: column;
+  gap: 8px;
+  padding: 50px 12px 16px;
+}
+
+/* ── Card base ── */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-bd);
+  border-radius: 16px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  overflow: hidden;
+  transition: background 0.6s, border-color 0.6s;
+}
+
+/* ══ CARD 1: Now Playing ══ */
+#card-now {
+  flex-shrink: 0;
+  padding: 14px 16px 10px;
+}
+#now-row {
+  display: flex; align-items: center; gap: 14px;
+}
+#cat-wrap {
+  flex-shrink: 0;
+  width: 76px; height: 76px;
+  border-radius: 50%;
+  overflow: hidden;
+  mask-image: radial-gradient(ellipse 88% 88% at 50% 45%, black 55%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 88% 88% at 50% 45%, black 55%, transparent 100%);
+  filter: drop-shadow(0 3px 10px var(--glow2));
+}
+#cat-pic {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: 50% 22%;
+  transition: object-position 0.5s ease;
+}
+#card-now.is-playing #cat-wrap {
+  animation: cat-sway 1s ease-in-out infinite;
+}
+@keyframes cat-sway {
+  0%,100% { transform: rotate(-1.5deg) translateY(0); }
+  50%      { transform: rotate(1.5deg) translateY(-1px); }
+}
+
+#song-info { flex: 1; min-width: 0; }
+#song-title {
+  font-size: 15px; font-weight: 300;
+  letter-spacing: 0.04em;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#song-artist {
+  font-size: 11px; color: var(--text-dim);
+  letter-spacing: 0.1em; margin-top: 4px; font-weight: 200;
+}
+#ctrl-row {
+  display: flex; align-items: center; gap: 14px; margin-top: 10px;
+}
+.ctrl-btn {
+  background: none; border: none;
+  color: var(--text-dim); cursor: pointer;
+  font-size: 13px; padding: 3px;
+  font-family: inherit; letter-spacing: -0.02em;
+  transition: color 0.2s;
+}
+.ctrl-btn:hover { color: var(--accent); }
+#play-btn {
+  width: 32px; height: 32px;
+  background: rgba(140,180,255,0.08);
+  border: 1px solid var(--card-bd) !important;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; color: var(--text);
+  line-height: 1; letter-spacing: -1px;
+  padding: 0; text-indent: 0;
+  transition: all 0.2s;
+}
+#play-btn:hover {
+  border-color: var(--accent) !important;
+  color: var(--accent);
+  box-shadow: 0 0 12px var(--glow);
+}
+#prog-wrap {
+  display: flex; align-items: center; gap: 8px;
+  margin-top: 10px;
+}
+.t-lbl {
+  font-size: 10px; color: var(--text-dim); font-weight: 200;
+  letter-spacing: 0.04em; min-width: 26px;
+  font-variant-numeric: tabular-nums;
+}
+#prog-track {
+  flex: 1; height: 1.5px;
+  background: var(--card-bd); border-radius: 2px;
+  cursor: pointer;
+}
+#prog-fill {
+  height: 100%; width: 0%;
+  background: var(--accent); border-radius: 2px;
+  box-shadow: 0 0 6px var(--glow);
+  transition: width 0.4s linear, background 0.6s;
+}
+
+/* ══ CARD 2: Lyrics ══ */
+#card-lyrics {
+  flex-shrink: 0;
+  height: 148px;
+  padding: 12px 16px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+}
+#card-lyrics::before,
+#card-lyrics::after {
+  content: '';
+  position: absolute; left: 0; right: 0; height: 32px;
+  z-index: 2; pointer-events: none;
+}
+#card-lyrics::before { top: 0; background: linear-gradient(var(--card-bg), transparent); }
+#card-lyrics::after  { bottom: 0; background: linear-gradient(transparent, var(--card-bg)); }
+
+#lyrics-scroll {
+  position: relative;
+  display: flex; flex-direction: column;
+  align-items: center; gap: 3px; width: 100%;
+  transition: transform 0.55s cubic-bezier(0.4,0,0.2,1);
+}
+.lyric-line {
+  font-size: 12px; font-weight: 200;
+  color: var(--text-dim); text-align: center;
+  letter-spacing: 0.1em; line-height: 2;
+  width: 100%; opacity: 0.45;
+  transition: color 0.4s, font-size 0.4s, opacity 0.4s, font-weight 0.4s;
+}
+.lyric-line.near  { color: var(--text); opacity: 0.75; font-size: 12.5px; }
+.lyric-line.active {
+  color: var(--accent); opacity: 1; font-size: 14px; font-weight: 300;
+  text-shadow: 0 0 20px var(--glow);
+}
+[data-theme="warm"] .lyric-line.active {
+  text-shadow: 0 0 20px rgba(140,90,30,0.3);
+}
+
+/* ══ CARD 3: Chat ══ */
+#card-chat {
+  flex: 1;
+  min-height: 200px;
+  display: flex; flex-direction: column;
+  overflow: hidden;
+}
+#messages {
+  flex: 1; overflow-y: auto;
+  padding: 12px 14px 8px;
+  display: flex; flex-direction: column; gap: 10px;
+  scrollbar-width: none;
+}
+#messages::-webkit-scrollbar { display: none; }
+.msg { display: flex; flex-direction: column; gap: 5px; }
+.bubble {
+  padding: 8px 12px;
+  font-size: 13px; font-weight: 300; line-height: 1.75;
+  letter-spacing: 0.02em; max-width: 88%;
+  border-radius: 12px 12px 12px 3px;
+  border: 1px solid var(--card-bd);
+  transition: all 0.5s;
+}
+.msg.user .bubble {
+  align-self: flex-end;
+  background: var(--bubble-u);
+  border-radius: 12px 12px 3px 12px;
+}
+.msg.lim .bubble {
+  align-self: flex-start;
+  background: var(--bubble-l);
+}
+[data-theme="warm"] .bubble { font-weight: 400; color: rgba(77,39,18,0.93); }
+[data-theme="warm"] .s-name { font-weight: 400; }
+.songs { display: flex; flex-direction: column; gap: 5px; }
+.song-card {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 12px;
+  background: rgba(140,180,255,0.05);
+  border: 1px solid var(--card-bd);
+  border-radius: 10px; cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  max-width: 88%;
+}
+.song-card:hover  { border-color: var(--accent); }
+.song-card.playing { border-color: var(--accent); box-shadow: 0 0 8px var(--glow); }
+[data-theme="warm"] .song-card { background: rgba(240,220,185,0.5); }
+.s-icon { font-size: 12px; color: var(--text-dim); flex-shrink: 0; transition: color 0.2s; }
+.song-card.playing .s-icon { color: var(--accent); }
+.s-info { flex: 1; min-width: 0; }
+.s-name { font-size: 13px; font-weight: 300; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.s-art  { font-size: 11px; font-weight: 200; color: var(--text-dim); margin-top: 1px; }
+.thinking {
+  align-self: flex-start; font-size: 11px; color: var(--text-dim);
+  letter-spacing: 0.15em; padding: 2px 0; font-weight: 200;
+  animation: think 1.6s ease-in-out infinite;
+}
+@keyframes think { 0%,100%{opacity:0.2} 50%{opacity:0.8} }
+
+/* ══ CARD 4: Input ══ */
+#card-input {
+  flex-shrink: 0;
+  padding: 8px 12px;
+  display: flex; gap: 8px; align-items: flex-end;
+}
+#input {
+  flex: 1;
+  background: var(--input-bg);
+  border: 1px solid var(--card-bd);
+  border-radius: 16px;
+  padding: 8px 14px;
+  color: var(--text);
+  font-size: 13px; font-family: inherit; font-weight: 300;
+  outline: none; resize: none;
+  line-height: 1.5; max-height: 90px;
+  overflow-y: auto; scrollbar-width: none;
+  transition: border-color 0.2s;
+  letter-spacing: 0.02em;
+}
+#input:focus { border-color: var(--accent); }
+#input::placeholder { color: var(--text-dim); }
+#send-btn {
+  width: 34px; height: 34px; flex-shrink: 0;
+  background: var(--accent);
+  border: none;
+  border-radius: 50%; color: #fff;
+  font-size: 16px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 2px 12px var(--glow);
+  transition: all 0.2s;
+  line-height: 1;
+}
+#send-btn:hover { filter: brightness(1.15); transform: scale(1.05); }
+#send-btn:disabled { opacity: 0.3; cursor: default; }
+[data-theme="warm"] #send-btn { background: #7a4a10; }
+
+audio { display: none; }
+</style>
+</head>
+<body>
+
+<!-- Warm bakery SVG decorations -->
+<svg class="warm-deco" style="top:58px;left:6px;width:70px;height:50px" viewBox="0 0 70 50" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 38 Q2 22 18 12 Q28 6 38 10 Q52 16 58 32 Q62 44 52 46 Q40 50 28 44 Q12 48 8 38 Z" opacity="0.8"/>
+  <path d="M12 35 Q18 20 30 16 Q42 14 50 28" opacity="0.6"/>
+  <path d="M14 31 Q22 20 34 18 Q46 18 52 30" opacity="0.4"/>
+  <path d="M16 27 Q26 20 36 20 Q46 22 50 32" opacity="0.25"/>
+  <circle cx="10" cy="40" r="2" opacity="0.5"/>
+  <circle cx="56" cy="34" r="2" opacity="0.5"/>
+</svg>
+<svg class="warm-deco" style="bottom:110px;right:4px;width:64px;height:48px" viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="4" y="8" width="56" height="36" rx="5" opacity="0.8"/>
+  <line x1="4" y1="22" x2="60" y2="22" opacity="0.65"/>
+  <line x1="4" y1="30" x2="60" y2="30" opacity="0.45"/>
+  <line x1="22" y1="8" x2="22" y2="44" opacity="0.65"/>
+  <line x1="40" y1="8" x2="40" y2="44" opacity="0.65"/>
+  <text x="10" y="20" font-size="5" fill="currentColor" stroke="none" opacity="0.5">✦</text>
+</svg>
+<svg class="warm-deco" style="top:220px;right:2px;width:58px;height:56px" viewBox="0 0 58 56" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 28 Q10 8 29 6 Q48 8 50 28" opacity="0.8"/>
+  <path d="M6 30 L6 42 Q6 50 29 50 Q52 50 52 42 L52 30" opacity="0.75"/>
+  <ellipse cx="29" cy="30" rx="23" ry="7" opacity="0.7"/>
+  <path d="M14 25 Q18 14 29 12 Q40 14 44 25" opacity="0.4"/>
+  <path d="M20 24 Q24 16 29 15 Q34 16 38 24" opacity="0.25"/>
+</svg>
+
+<div id="warm-mark">life is like a box of chocolate ✦</div>
+<div id="bg-overlay"></div>
+<canvas id="stars-canvas"></canvas>
+
+<span class="star-deco" style="top:30px;left:120px;animation-delay:0s">✦</span>
+<span class="star-deco" style="top:80px;right:40px;font-size:8px;animation-delay:1.2s">✦</span>
+<span class="star-deco" style="top:160px;left:20px;font-size:7px;animation-delay:2s">✦</span>
+
+<div id="lim-label">lim</div>
+<button id="theme-btn">✦ 暖</button>
+<span id="font-label"></span>
+<button id="font-btn">字</button>
+
+<!-- Background images -->
+<div id="bg-layer">
+  <img id="bg-img" src="/assets/shenself-bg.jpg" alt="">
+</div>
+<div id="bg-warm">
+  <img src="/assets/bg-warm.jpg" alt="">
+</div>
+
+<div id="app">
+
+  <!-- Card 1: Now Playing -->
+  <div class="card" id="card-now">
+    <div id="now-row">
+      <div id="cat-wrap">
+        <img id="cat-pic" src="/assets/lim-cat.jpg" alt="lim">
+      </div>
+      <div id="song-info">
+        <div id="song-title">lim · 等你来</div>
+        <div id="song-artist">周深</div>
+        <div id="ctrl-row">
+          <button class="ctrl-btn" id="prev-btn">⟨⟨</button>
+          <button class="ctrl-btn" id="play-btn">▷</button>
+          <button class="ctrl-btn" id="next-btn">⟩⟩</button>
+        </div>
+      </div>
+    </div>
+    <div id="prog-wrap">
+      <span class="t-lbl" id="t-curr">0:00</span>
+      <div id="prog-track"><div id="prog-fill"></div></div>
+      <span class="t-lbl" id="t-total" style="text-align:right">—:——</span>
+    </div>
+  </div>
+
+  <!-- Card 2: Lyrics -->
+  <div class="card" id="card-lyrics">
+    <div id="lyrics-scroll">
+      <div class="lyric-line active">· · ·</div>
+    </div>
+  </div>
+
+  <!-- Card 3: Chat -->
+  <div class="card" id="card-chat">
+    <div id="messages"></div>
+  </div>
+
+  <!-- Card 4: Input -->
+  <div class="card" id="card-input">
+    <textarea id="input" placeholder="今天想听什么" rows="1"></textarea>
+    <button id="send-btn">&#10148;</button>
+  </div>
+
+</div>
+
+<audio id="music-player"></audio>
+
+<script>
+/* ══ Stars ══ */
+const canvas = document.getElementById('stars-canvas');
+const ctx    = canvas.getContext('2d');
+let stars    = [];
+function initStars() {
+  canvas.width  = window.innerWidth;
+  canvas.height = window.innerHeight;
+  stars = Array.from({length: 50}, () => ({
+    x: Math.random() * canvas.width,
+    y: Math.random() * canvas.height,
+    r: Math.random() * 1.0 + 0.2,
+    op: Math.random() * 0.4 + 0.08,
+    spd: Math.random() * 0.1 + 0.04,
+    phase: Math.random() * Math.PI * 2,
+  }));
+}
+function animStars() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  const warm = document.body.dataset.theme === 'warm';
+  const rgb  = warm ? '255,210,110' : '175,210,255';
+  stars.forEach(s => {
+    s.phase += 0.016;
+    const op = s.op * (0.55 + 0.45 * Math.sin(s.phase));
+    ctx.beginPath();
+    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(${rgb},${op})`;
+    ctx.fill();
+    s.y -= s.spd;
+    if (s.y < -2) { s.y = canvas.height + 2; s.x = Math.random() * canvas.width; }
+  });
+  requestAnimationFrame(animStars);
+}
+initStars();
+animStars();
+window.addEventListener('resize', initStars);
+
+/* ══ Theme ══ */
+const themeBtn  = document.getElementById('theme-btn');
+const bgOverlay = document.getElementById('bg-overlay');
+let warm = false;
+themeBtn.addEventListener('click', () => {
+  warm = !warm;
+  document.body.dataset.theme = warm ? 'warm' : '';
+  themeBtn.textContent = warm ? '✦ 冷' : '✦ 暖';
+  bgOverlay.style.background = warm
+    ? 'rgba(240,225,195,0.18)'
+    : 'rgba(4,6,18,0.28)';
+  const warmCardBg  = warm ? 'rgba(248,238,218,0.72)' : '';
+  const warmCardBd  = warm ? 'rgba(140,90,30,0.18)'   : '';
+  const warmText    = warm ? '#4d2712' : '';
+  const warmTextDim = warm ? '#8a5c30' : '';
+  document.querySelectorAll('.card').forEach(el => {
+    el.style.background  = warmCardBg;
+    el.style.borderColor = warmCardBd;
+    el.style.color       = warmText;
+  });
+  document.querySelectorAll('.bubble, .song-card').forEach(el => {
+    el.style.borderColor = warmCardBd;
+  });
+  document.querySelectorAll('.s-art, .t-lbl, .thinking').forEach(el => {
+    el.style.color = warmTextDim;
+  });
+  document.querySelectorAll('.bubble').forEach(el => {
+    el.style.color      = warm ? 'rgba(77,39,18,0.93)' : '';
+    el.style.fontWeight = warm ? '400' : '';
+  });
+  document.getElementById('prog-fill').style.background  = warm ? '#7a4a10' : '';
+  document.getElementById('prog-track').style.background = warm ? 'rgba(140,90,30,0.18)' : '';
+  document.getElementById('input').style.background      = warm ? 'rgba(240,225,195,0.6)' : '';
+  document.getElementById('input').style.color           = warm ? '#2a1408' : '';
+  document.getElementById('input').style.borderColor     = warm ? 'rgba(140,90,30,0.18)' : '';
+  const catPic = document.getElementById('cat-pic');
+  catPic.src = warm ? '/assets/lim-warm.jpg' : '/assets/lim-cat.jpg';
+  catPic.style.objectPosition = warm ? '50% 35%' : '50% 22%';
+});
+
+/* ══ Playback ══ */
+const musicEl   = document.getElementById('music-player');
+const cardNow   = document.getElementById('card-now');
+const songTitle = document.getElementById('song-title');
+const songArtst = document.getElementById('song-artist');
+const playBtn   = document.getElementById('play-btn');
+const progFill  = document.getElementById('prog-fill');
+const tCurr     = document.getElementById('t-curr');
+const tTotal    = document.getElementById('t-total');
+const lyrScroll = document.getElementById('lyrics-scroll');
+
+let queue = [], curIdx = -1;
+
+function fmt(s) {
+  if (!s || isNaN(s)) return '0:00';
+  return `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+}
+function setPlaying(on) {
+  playBtn.textContent = on ? '▐▐' : '▷';
+  cardNow.classList.toggle('is-playing', on);
+}
+
+musicEl.addEventListener('timeupdate', () => {
+  if (!musicEl.duration) return;
+  progFill.style.width = (musicEl.currentTime / musicEl.duration * 100) + '%';
+  tCurr.textContent = fmt(musicEl.currentTime);
+  syncLyrics(musicEl.currentTime);
+});
+musicEl.addEventListener('loadedmetadata', () => { tTotal.textContent = fmt(musicEl.duration); });
+musicEl.addEventListener('play',  () => setPlaying(true));
+musicEl.addEventListener('pause', () => setPlaying(false));
+musicEl.addEventListener('error', () => { setCardState(curIdx, false); playIdx(curIdx + 1); });
+
+document.getElementById('prog-track').addEventListener('click', e => {
+  if (!musicEl.duration) return;
+  const r = e.currentTarget.getBoundingClientRect();
+  musicEl.currentTime = ((e.clientX - r.left) / r.width) * musicEl.duration;
+});
+playBtn.addEventListener('click', () => {
+  if (musicEl.paused) { if (curIdx >= 0) musicEl.play(); }
+  else musicEl.pause();
+});
+document.getElementById('prev-btn').addEventListener('click', () => playIdx(Math.max(0, curIdx-1)));
+document.getElementById('next-btn').addEventListener('click', () => playIdx(curIdx+1));
+
+/* ══ Lyrics ══ */
+let lyrics = [], lastLyricIdx = -1, lyricTY = 0;
+function resetLyricScroll() {
+  lyricTY = 0;
+  lyrScroll.style.transition = 'none';
+  lyrScroll.style.transform  = 'translateY(0)';
+}
+function setLyrics(lines) {
+  lyrics = lines; lastLyricIdx = -1;
+  lyrScroll.innerHTML = lines.map((l,i) =>
+    `<div class="lyric-line" data-i="${i}">${esc(l.text)}</div>`
+  ).join('');
+  resetLyricScroll();
+}
+function syncLyrics(t) {
+  if (!lyrics.length) return;
+  let active = 0;
+  for (let i = 0; i < lyrics.length; i++) { if (lyrics[i].time <= t) active = i; }
+  if (active === lastLyricIdx) return;
+  lastLyricIdx = active;
+  const lines = lyrScroll.querySelectorAll('.lyric-line');
+  lines.forEach((el, i) => {
+    el.classList.toggle('active', i === active);
+    el.classList.toggle('near', Math.abs(i - active) === 1);
+  });
+  const line = lines[active];
+  if (line) {
+    const cardLyrics = document.getElementById('card-lyrics');
+    const cardCenter = cardLyrics.getBoundingClientRect().top + cardLyrics.getBoundingClientRect().height / 2;
+    const lineCenter = line.getBoundingClientRect().top + line.getBoundingClientRect().height / 2;
+    lyricTY += cardCenter - lineCenter;
+    lyrScroll.style.transition = '';
+    lyrScroll.style.transform  = `translateY(${lyricTY}px)`;
+  }
+}
+
+/* ══ Queue ══ */
+function setCardState(idx, on) {
+  const item = queue[idx];
+  if (!item?.card) return;
+  item.card.classList.toggle('playing', on);
+  item.card.querySelector('.s-icon').textContent = on ? '▐▐' : '▷';
+}
+function playIdx(idx) {
+  if (idx < 0 || idx >= queue.length) return;
+  setCardState(curIdx, false);
+  curIdx = idx;
+  setCardState(curIdx, true);
+  const item = queue[idx];
+  if (item.card) {
+    songTitle.textContent = item.card.querySelector('.s-name').textContent;
+    songArtst.textContent = item.card.querySelector('.s-art').textContent;
+  }
+  lyrScroll.innerHTML = '<div class="lyric-line active">· · ·</div>';
+  lyrics = []; lastLyricIdx = -1;
+  resetLyricScroll();
+  musicEl.src = `/api/play/${item.id}`;
+  musicEl.play();
+  fetch(`/api/lyrics/${item.id}`).then(r=>r.json()).then(d=>{ if(d?.lines?.length) setLyrics(d.lines); }).catch(()=>{});
+  const t0 = Date.now();
+  musicEl.onended = () => {
+    fetch(`/api/scrobble/${item.id}`, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({time:Math.round((Date.now()-t0)/1000)})}).catch(()=>{});
+    setCardState(curIdx, false); playIdx(curIdx+1);
+  };
+}
+function playSong(card, idx) {
+  if (curIdx === idx && !musicEl.paused) { musicEl.pause(); setCardState(idx, false); curIdx = -1; }
+  else { playIdx(idx); }
+}
+window.playSong = playSong;
+
+/* ══ Chat ══ */
+const msgsEl  = document.getElementById('messages');
+const inputEl = document.getElementById('input');
+const sendBtn = document.getElementById('send-btn');
+
+try {
+  const ws = new WebSocket(`ws://${location.host}`);
+  ws.onmessage = e => { const d=JSON.parse(e.data); if(d.type==='push') appendLim(d.say,d.play??[]); };
+} catch(_) {}
+
+fetch('/api/history').then(r=>r.json()).then(({history})=>{
+  history.forEach(msg => msg.role==='user' ? appendUser(msg.content) : appendLim(msg.content,[]));
+}).catch(()=>{});
+
+inputEl.addEventListener('input', () => {
+  inputEl.style.height = 'auto';
+  inputEl.style.height = Math.min(inputEl.scrollHeight, 90) + 'px';
+});
+inputEl.addEventListener('keydown', e => { if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send();} });
+sendBtn.addEventListener('click', send);
+
+async function send() {
+  const text = inputEl.value.trim(); if(!text) return;
+  inputEl.value = ''; inputEl.style.height = 'auto';
+  setLoading(true); appendUser(text);
+  const thinking = appendThinking();
+  try {
+    const res  = await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text})});
+    const data = await res.json(); thinking.remove();
+    if(data.action) handleAction(data.action);
+    else appendLim(data.say??'', data.play??[]);
+  } catch { thinking.remove(); appendLim('喵，出了点问题。',[]); }
+  finally { setLoading(false); }
+}
+
+function appendUser(text) {
+  const d = document.createElement('div'); d.className = 'msg user';
+  d.innerHTML = `<div class="bubble">${esc(text)}</div>`;
+  msgsEl.appendChild(d); scrollBot();
+}
+function appendLim(say, songs) {
+  const d = document.createElement('div'); d.className = 'msg lim';
+  let html = say ? `<div class="bubble">${esc(say)}</div>` : '';
+  if(songs.length) {
+    const base = queue.length;
+    songs.forEach(s => queue.push({id:s.id, card:null}));
+    html += `<div class="songs">${songs.map((s,i) =>
+      `<div class="song-card" data-queue="${base+i}" onclick="playSong(this,${base+i})">
+        <span class="s-icon">▷</span>
+        <div class="s-info">
+          <div class="s-name">${esc(s.name)}</div>
+          <div class="s-art">${esc(s.artist)}</div>
+        </div>
+      </div>`
+    ).join('')}</div>`;
+    requestAnimationFrame(() => {
+      songs.forEach((_,i) => { const idx = base+i; queue[idx].card = document.querySelector(`[data-queue="${idx}"]`); });
+    });
+  }
+  d.innerHTML = html; msgsEl.appendChild(d); scrollBot();
+  if (warm) {
+    d.querySelectorAll('.bubble').forEach(el => { el.style.color = 'rgba(77,39,18,0.93)'; el.style.fontWeight = '400'; });
+    d.querySelectorAll('.song-card').forEach(el => { el.style.borderColor = 'rgba(140,90,30,0.18)'; });
+  }
+}
+function appendThinking() {
+  const d = document.createElement('div'); d.className = 'thinking'; d.textContent = '喵在想……';
+  msgsEl.appendChild(d); scrollBot(); return d;
+}
+function handleAction(a) {
+  if(a==='next')   playIdx(curIdx+1);
+  if(a==='prev')   playIdx(Math.max(0,curIdx-1));
+  if(a==='pause')  musicEl.pause();
+  if(a==='resume') musicEl.play();
+}
+function setLoading(on) { sendBtn.disabled = on; inputEl.disabled = on; }
+function scrollBot() { msgsEl.scrollTop = msgsEl.scrollHeight; }
+function esc(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\n/g,'<br>');
+}
+
+/* ══ Font picker ══ */
+const fonts = [
+  { name: '细宋', css: "'Noto Serif SC', serif" },
+  { name: '小薇', css: "'ZCOOL XiaoWei', serif" },
+  { name: '无衬线', css: "'Noto Sans SC', sans-serif" },
+  { name: '毛笔', css: "'Ma Shan Zheng', cursive" },
+];
+let fontIdx = 2;
+function applyFont() {
+  document.body.style.fontFamily = fonts[fontIdx].css;
+  document.getElementById('font-label').textContent = fonts[fontIdx].name;
+}
+applyFont();
+document.getElementById('font-btn').addEventListener('click', () => {
+  fontIdx = (fontIdx + 1) % fonts.length;
+  applyFont();
+});
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('/sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>

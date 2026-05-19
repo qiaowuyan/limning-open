@@ -1,0 +1,39 @@
+# 依赖
+node_modules/
+
+# 凭证（cookie 在里面，绝对不要提交）
+.env
+.env.local
+
+# 用户私人数据
+state.json
+.health_state.json
+
+# 音频与歌词缓存（版权所有方所有，不入库）
+public/songs/*.mp3
+public/songs/*.lrc.json
+!public/songs/.gitkeep
+
+# 图片素材（自己挑自己加，放进 public/assets/ 即可）
+public/assets/*.jpg
+public/assets/*.jpeg
+public/assets/*.png
+public/assets/*.webp
+!public/assets/.gitkeep
+
+# 日志
+logs/
+download.log
+*.log
+
+# 系统文件
+.DS_Store
+.claude/
+
+# 临时数据
+shenlist.json
+
+# 工作笔记（如果用 plan.md 当跨 session 上下文）
+plan.md
+plan-*.md
+gaps.md

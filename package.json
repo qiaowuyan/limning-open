@@ -1,0 +1,21 @@
+{
+  "name": "limning",
+  "version": "0.1.0",
+  "description": "一只名叫 Lim 的小猫，陪你听歌。",
+  "main": "server.js",
+  "type": "commonjs",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "start:local": "LOCAL_SONGS=1 node server.js",
+    "download": "node scripts/download_songs.js",
+    "download:qq": "node scripts/download_songs_qq.js",
+    "tag": "node scripts/tag_songs.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.91.1",
+    "express": "^4.19.2",
+    "node-cron": "^4.2.1",
+    "ws": "^8.20.0"
+  }
+}

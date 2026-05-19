@@ -1,0 +1,5093 @@
+[
+  {
+    "id": 1428598981,
+    "name": "Monsters (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "歌手·当打之年 第5期",
+    "duration": 246,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "mid",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 1815684465,
+    "name": "Rubia",
+    "artists": [
+      "周深"
+    ],
+    "album": "Rubia",
+    "duration": 194,
+    "pop": 100,
+    "year": 2021,
+    "alias": [
+      "崩坏3《渡尘》动画短片印象曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "journey+love",
+    "scene": "rain"
+  },
+  {
+    "id": 1410824365,
+    "name": "不群",
+    "artists": [
+      "恋恋故人难",
+      "周深"
+    ],
+    "album": "不群",
+    "duration": 228,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "duet",
+    "mood": "solemn",
+    "energy": "high",
+    "theme": "self"
+  },
+  {
+    "id": 2731385056,
+    "name": "云裳羽衣曲 周深",
+    "artists": [
+      "RYO凉夜"
+    ],
+    "album": "",
+    "duration": 296,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "morning",
+    "motif": "mountain"
+  },
+  {
+    "id": 2600804126,
+    "name": "云边的风筝",
+    "artists": [
+      "周深"
+    ],
+    "album": "云边的风筝",
+    "duration": 262,
+    "pop": 100,
+    "year": 2024,
+    "alias": [
+      "又名：我们的王莺莺"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "farewell+homeland"
+  },
+  {
+    "id": 2014291207,
+    "name": "人是_",
+    "artists": [
+      "周深"
+    ],
+    "album": "人是_",
+    "duration": 275,
+    "pop": 100,
+    "year": 2023,
+    "alias": [
+      "电影《流浪地球2》定义主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "high",
+    "theme": "self"
+  },
+  {
+    "id": 226836,
+    "name": "你怎么说",
+    "artists": [
+      "邓丽君"
+    ],
+    "album": "天国的情人",
+    "duration": 204,
+    "pop": 100,
+    "year": 2009,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 2157073216,
+    "name": "借过一下（电视剧《庆余年2》片尾曲）",
+    "artists": [
+      "琉焉"
+    ],
+    "album": "借过一下",
+    "duration": 293,
+    "pop": 100,
+    "year": 2024,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self+journey"
+  },
+  {
+    "id": 1892532629,
+    "name": "光亮",
+    "artists": [
+      "周深"
+    ],
+    "album": "光亮",
+    "duration": 288,
+    "pop": 100,
+    "year": 2021,
+    "alias": [
+      "大型纪录片《紫禁城》主题歌"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "homeland",
+    "motif": "city"
+  },
+  {
+    "id": 1899994040,
+    "name": "光亮",
+    "artists": [
+      "周深"
+    ],
+    "album": "大型纪录片《紫禁城》主题歌音乐专辑",
+    "duration": 288,
+    "pop": 100,
+    "year": 2021,
+    "alias": [
+      "大型纪录片《紫禁城》主题歌"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "homeland",
+    "motif": "city"
+  },
+  {
+    "id": 3330125078,
+    "name": "全世界下雨 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划2 第9期",
+    "duration": 250,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love",
+    "scene": "rain"
+  },
+  {
+    "id": 1465313631,
+    "name": "化身孤岛的鲸",
+    "artists": [
+      "周深"
+    ],
+    "album": "化身孤岛的鲸",
+    "duration": 265,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love+journey",
+    "motif": "sea"
+  },
+  {
+    "id": 29759370,
+    "name": "卷珠帘",
+    "artists": [
+      "周深"
+    ],
+    "album": "卷珠帘",
+    "duration": 166,
+    "pop": 100,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love",
+    "scene": "rain"
+  },
+  {
+    "id": 3350622363,
+    "name": "吉量 live",
+    "artists": [
+      "周深深花溪分深"
+    ],
+    "album": "吉量 live",
+    "duration": 225,
+    "pop": 100,
+    "year": null,
+    "alias": [
+      "2026春晚热门歌曲"
+    ],
+    "type": "live",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "mid",
+    "theme": "wuxia",
+    "motif": "star"
+  },
+  {
+    "id": 1415078941,
+    "name": "听我说",
+    "artists": [
+      "周深"
+    ],
+    "album": "听我说",
+    "duration": 236,
+    "pop": 100,
+    "year": 2020,
+    "alias": [
+      "五福贺岁短片《到哪儿了》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "low",
+    "theme": "life"
+  },
+  {
+    "id": 2155533400,
+    "name": "嗨",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 240,
+    "pop": 100,
+    "year": 2024,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 3327897363,
+    "name": "地球没有你 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划2 第8期",
+    "duration": 221,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love",
+    "motif": "star"
+  },
+  {
+    "id": 516823132,
+    "name": "大鱼 (唱片版)",
+    "artists": [
+      "周深"
+    ],
+    "album": "深的深",
+    "duration": 317,
+    "pop": 100,
+    "year": 2017,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "farewell",
+    "scene": "night",
+    "motif": "sea"
+  },
+  {
+    "id": 416385506,
+    "name": "大鱼 （Cover 周深）",
+    "artists": [
+      "双笙（陈元汐）"
+    ],
+    "album": "大鱼（翻唱）",
+    "duration": 319,
+    "pop": 100,
+    "year": 2016,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love+farewell",
+    "scene": "night",
+    "motif": "sea"
+  },
+  {
+    "id": 1414813561,
+    "name": "天下有情人 (Live)",
+    "artists": [
+      "李克勤",
+      "周深"
+    ],
+    "album": "中国梦之声·我们的歌 第10期",
+    "duration": 269,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "duet",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 1906097379,
+    "name": "好好生活就是美好生活",
+    "artists": [
+      "周深"
+    ],
+    "album": "好好生活就是美好生活",
+    "duration": 222,
+    "pop": 100,
+    "year": 2021,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "mid",
+    "theme": "life"
+  },
+  {
+    "id": 2016115519,
+    "name": "好春光 (Live版)",
+    "artists": [
+      "周深"
+    ],
+    "album": "时光音乐会2 第7期",
+    "duration": 188,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "nature+life",
+    "motif": "mountain"
+  },
+  {
+    "id": 2124381474,
+    "name": "小美满",
+    "artists": [
+      "周深"
+    ],
+    "album": "小美满",
+    "duration": 214,
+    "pop": 100,
+    "year": 2024,
+    "alias": [
+      "电影《热辣滚烫》热辣陪伴曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "low",
+    "theme": "life",
+    "scene": "morning"
+  },
+  {
+    "id": 3332756112,
+    "name": "山灵 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划2 第10期",
+    "duration": 276,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "nature",
+    "motif": "mountain"
+  },
+  {
+    "id": 3324801830,
+    "name": "怜悯 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划2 第7期",
+    "duration": 276,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love+farewell"
+  },
+  {
+    "id": 2660150669,
+    "name": "总有美好在路上",
+    "artists": [
+      "周深"
+    ],
+    "album": "总有美好在路上",
+    "duration": 227,
+    "pop": 100,
+    "year": null,
+    "alias": [
+      "人民日报新媒体跨年主题歌曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "life+journey",
+    "scene": "morning"
+  },
+  {
+    "id": 1401790402,
+    "name": "愿得一心人",
+    "artists": [
+      "周深"
+    ],
+    "album": "愿得一心人",
+    "duration": 299,
+    "pop": 100,
+    "year": 2019,
+    "alias": [
+      "《鹤唳华亭》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 2098693162,
+    "name": "我以渺小爱你",
+    "artists": [
+      "周深"
+    ],
+    "album": "我以渺小爱你",
+    "duration": 283,
+    "pop": 100,
+    "year": 2023,
+    "alias": [
+      "环保公益纪实节目 《一路前行》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "love+journey",
+    "motif": "sea"
+  },
+  {
+    "id": 1888076998,
+    "name": "我只在乎你",
+    "artists": [
+      "邓丽君"
+    ],
+    "album": "温情如水国语集",
+    "duration": 256,
+    "pop": 100,
+    "year": 2021,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love"
+  },
+  {
+    "id": 2716084725,
+    "name": "我想你了",
+    "artists": [
+      "周深"
+    ],
+    "album": "小深情",
+    "duration": 176,
+    "pop": 100,
+    "year": 2025,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night",
+    "motif": "city"
+  },
+  {
+    "id": 1924224595,
+    "name": "我的答案",
+    "artists": [
+      "周深"
+    ],
+    "album": "以法之名",
+    "duration": 211,
+    "pop": 100,
+    "year": null,
+    "alias": [
+      "人民检察概念曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "high",
+    "theme": "self+life"
+  },
+  {
+    "id": 2758217917,
+    "name": "时差 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划2 第1期",
+    "duration": 194,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love+farewell",
+    "scene": "night"
+  },
+  {
+    "id": 2137074704,
+    "name": "春雪",
+    "artists": [
+      "周深",
+      "TerryZhong钟天利"
+    ],
+    "album": "春雪",
+    "duration": 208,
+    "pop": 100,
+    "year": 2024,
+    "alias": [],
+    "type": "studio",
+    "collab": "duet",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love+farewell",
+    "scene": "night"
+  },
+  {
+    "id": 3315584749,
+    "name": "晚风请你告诉她 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划2 第3期",
+    "duration": 255,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night",
+    "motif": "sea"
+  },
+  {
+    "id": 1432427879,
+    "name": "有可能的夜晚 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "歌手·当打之年 第7期",
+    "duration": 324,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 1941629582,
+    "name": "有我",
+    "artists": [
+      "周深"
+    ],
+    "album": "有我",
+    "duration": 243,
+    "pop": 100,
+    "year": 2022,
+    "alias": [
+      "庆祝中国共青团成立100周年主题宣传片《共青春》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "high",
+    "theme": "homeland"
+  },
+  {
+    "id": 1814080666,
+    "name": "望",
+    "artists": [
+      "周深"
+    ],
+    "album": "望",
+    "duration": 250,
+    "pop": 100,
+    "year": null,
+    "alias": [
+      "2021集五福主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "journey+homeland",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 2716084726,
+    "name": "来啊",
+    "artists": [
+      "周深"
+    ],
+    "album": "小深情",
+    "duration": 143,
+    "pop": 100,
+    "year": 2025,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "high",
+    "theme": "love"
+  },
+  {
+    "id": 2707333836,
+    "name": "梦见你",
+    "artists": [
+      "周深"
+    ],
+    "album": "梦见你",
+    "duration": 271,
+    "pop": 100,
+    "year": 2025,
+    "alias": [
+      "电影《时间之子》主题曲/片尾曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "love+farewell"
+  },
+  {
+    "id": 3363846920,
+    "name": "求真",
+    "artists": [
+      "周深"
+    ],
+    "album": "求真",
+    "duration": 252,
+    "pop": 100,
+    "year": null,
+    "alias": [
+      "《一人之下》动漫十周年主题曲暨异人男团团歌"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "high",
+    "theme": "self+wuxia"
+  },
+  {
+    "id": 2112196350,
+    "name": "浮光",
+    "artists": [
+      "周深"
+    ],
+    "album": "浮光",
+    "duration": 274,
+    "pop": 100,
+    "year": 2023,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "life",
+    "motif": "star"
+  },
+  {
+    "id": 30903117,
+    "name": "漂洋过海来看你",
+    "artists": [
+      "周深"
+    ],
+    "album": "漂洋过海来看你",
+    "duration": 183,
+    "pop": 100,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love+farewell"
+  },
+  {
+    "id": 2737796301,
+    "name": "漫漫",
+    "artists": [
+      "周深"
+    ],
+    "album": "小深情",
+    "duration": 233,
+    "pop": 100,
+    "year": 2025,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "low",
+    "theme": "life"
+  },
+  {
+    "id": 3373107752,
+    "name": "漫长的问候",
+    "artists": [
+      "周深"
+    ],
+    "album": "漫长的问候",
+    "duration": 272,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "homeland",
+    "motif": "mountain"
+  },
+  {
+    "id": 1837528900,
+    "name": "灯火里的中国 (舒楠监制 官方正式版)",
+    "artists": [
+      "张也",
+      "周深"
+    ],
+    "album": "灯火里的中国",
+    "duration": 240,
+    "pop": 100,
+    "year": 2021,
+    "alias": [],
+    "type": "studio",
+    "collab": "duet",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "homeland",
+    "scene": "night",
+    "motif": "city"
+  },
+  {
+    "id": 3320401890,
+    "name": "爱丽丝卿 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划2 第5期",
+    "duration": 240,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "mid",
+    "theme": "self"
+  },
+  {
+    "id": 1436150979,
+    "name": "爱若琉璃",
+    "artists": [
+      "周深"
+    ],
+    "album": "爱若琉璃",
+    "duration": 207,
+    "pop": 100,
+    "year": null,
+    "alias": [
+      "电视剧《琉璃》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love+wuxia"
+  },
+  {
+    "id": 2636183724,
+    "name": "璀璨冒险人 (Live)",
+    "artists": [
+      "张含韵",
+      "丁香晓晓"
+    ],
+    "album": "时光音乐会第四季 第1期",
+    "duration": 274,
+    "pop": 100,
+    "year": 2024,
+    "alias": [],
+    "type": "live",
+    "collab": "duet",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "journey+self",
+    "motif": "sea"
+  },
+  {
+    "id": 1447967001,
+    "name": "瞳 (出类拔萃)",
+    "artists": [
+      "周深"
+    ],
+    "album": "瞳 (出类拔萃)",
+    "duration": 230,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 2737796307,
+    "name": "空荡荡",
+    "artists": [
+      "周深"
+    ],
+    "album": "小深情",
+    "duration": 208,
+    "pop": 100,
+    "year": 2025,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love"
+  },
+  {
+    "id": 3365629721,
+    "name": "等晴天",
+    "artists": [
+      "周深"
+    ],
+    "album": "等晴天",
+    "duration": 268,
+    "pop": 100,
+    "year": 2026,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love+farewell",
+    "scene": "rain"
+  },
+  {
+    "id": 2758218405,
+    "name": "自诩周全 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划2 第1期",
+    "duration": 197,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 2134510626,
+    "name": "若梦",
+    "artists": [
+      "en（王翊恩）"
+    ],
+    "album": "若梦",
+    "duration": 237,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "wuxia+life"
+  },
+  {
+    "id": 2745032817,
+    "name": "若梦 周深",
+    "artists": [
+      "KONI可妮"
+    ],
+    "album": "若梦",
+    "duration": 244,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "wuxia+life"
+  },
+  {
+    "id": 2140776001,
+    "name": "蜃楼",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 226,
+    "pop": 100,
+    "year": 2024,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "self+life",
+    "motif": "city"
+  },
+  {
+    "id": 2648888545,
+    "name": "触不可及",
+    "artists": [
+      "周深"
+    ],
+    "album": "触不可及",
+    "duration": 207,
+    "pop": 100,
+    "year": 2019,
+    "alias": [
+      "《触不可及》（美版）电影同名推广曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self+journey",
+    "scene": "night"
+  },
+  {
+    "id": 1416619074,
+    "name": "请笃信一个梦",
+    "artists": [
+      "周深"
+    ],
+    "album": "请笃信一个梦",
+    "duration": 261,
+    "pop": 100,
+    "year": null,
+    "alias": [
+      "电影《姜子牙》片尾曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "life+journey",
+    "motif": "star"
+  },
+  {
+    "id": 3317990573,
+    "name": "象人 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划2 第4期",
+    "duration": 287,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "self+life"
+  },
+  {
+    "id": 1475596788,
+    "name": "起风了",
+    "artists": [
+      "周深"
+    ],
+    "album": "起风了",
+    "duration": 311,
+    "pop": 100,
+    "year": null,
+    "alias": [
+      "BILIBILI 11周年演讲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "journey+self",
+    "scene": "morning",
+    "motif": "mountain"
+  },
+  {
+    "id": 1330348068,
+    "name": "起风了",
+    "artists": [
+      "买辣椒也用券"
+    ],
+    "album": "起风了",
+    "duration": 325,
+    "pop": 100,
+    "year": 2018,
+    "alias": [
+      "原曲：《ヤキモチ》—高桥优"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "journey+self",
+    "scene": "morning",
+    "motif": "mountain"
+  },
+  {
+    "id": 436699548,
+    "name": "身骑白马 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "蒙面唱将猜猜猜 第六期",
+    "duration": 263,
+    "pop": 100,
+    "year": 2016,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "wuxia+love"
+  },
+  {
+    "id": 1434062381,
+    "name": "达拉崩吧 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "歌手·当打之年 第8期",
+    "duration": 245,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "high",
+    "theme": "wuxia+journey",
+    "motif": "mountain"
+  },
+  {
+    "id": 2116492838,
+    "name": "逆光 (live)",
+    "artists": [
+      "陈楚生",
+      "周深"
+    ],
+    "album": "声生不息·家年华 第7期",
+    "duration": 285,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "duet",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "love+self"
+  },
+  {
+    "id": 1954382369,
+    "name": "随风",
+    "artists": [
+      "周深"
+    ],
+    "album": "影视剧《古董局中局》原声带",
+    "duration": 222,
+    "pop": 100,
+    "year": null,
+    "alias": [
+      "影视剧《古董局中局》插曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "farewell",
+    "scene": "night"
+  },
+  {
+    "id": 1429392929,
+    "name": "雪花落下",
+    "artists": [
+      "周深"
+    ],
+    "album": "雪花落下",
+    "duration": 229,
+    "pop": 100,
+    "year": null,
+    "alias": [
+      "电视剧《冰糖炖雪梨》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love",
+    "motif": "star"
+  },
+  {
+    "id": 1406472218,
+    "name": "雪落下的声音 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "蒙面唱将猜猜猜第三季 第7期",
+    "duration": 235,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love"
+  },
+  {
+    "id": 1429908231,
+    "name": "Baby, До свидания (达尼亚) (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "歌手·当打之年 第6期",
+    "duration": 325,
+    "pop": 95,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "farewell+self",
+    "scene": "night",
+    "motif": "city"
+  },
+  {
+    "id": 3324801426,
+    "name": "Make up forever (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划2 第7期",
+    "duration": 215,
+    "pop": 95,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 1381365161,
+    "name": "【薛洋】 荒城渡",
+    "artists": [
+      "周深"
+    ],
+    "album": "陈情令 国风音乐专辑",
+    "duration": 259,
+    "pop": 95,
+    "year": null,
+    "alias": [
+      "《陈情令》薛洋人物主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "wuxia+self",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 1453342107,
+    "name": "不想睡",
+    "artists": [
+      "周深"
+    ],
+    "album": "不想睡",
+    "duration": 335,
+    "pop": 95,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 1920280202,
+    "name": "光字片",
+    "artists": [
+      "周深"
+    ],
+    "album": "《人世间》电视剧原声带",
+    "duration": 252,
+    "pop": 95,
+    "year": 2022,
+    "alias": [
+      "电视剧《人世间》歌曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "homeland+life",
+    "scene": "morning"
+  },
+  {
+    "id": 2117905342,
+    "name": "共鸣",
+    "artists": [
+      "周深"
+    ],
+    "album": "《祈今朝》影视剧原声大碟",
+    "duration": 215,
+    "pop": 95,
+    "year": null,
+    "alias": [
+      "仙剑六影视剧《祈今朝》独爱片尾主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "love+wuxia",
+    "motif": "star"
+  },
+  {
+    "id": 2010578107,
+    "name": "听见下雨的声音 (Live版)",
+    "artists": [
+      "周深"
+    ],
+    "album": "时光音乐会2 第4期",
+    "duration": 307,
+    "pop": 95,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "rain"
+  },
+  {
+    "id": 2643459060,
+    "name": "和光同尘",
+    "artists": [
+      "何芸希"
+    ],
+    "album": "和光同尘",
+    "duration": 248,
+    "pop": 95,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "mid",
+    "theme": "self+life"
+  },
+  {
+    "id": 2716087294,
+    "name": "嗨！人间",
+    "artists": [
+      "周深"
+    ],
+    "album": "小深情",
+    "duration": 218,
+    "pop": 95,
+    "year": 2025,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "mid",
+    "theme": "life+journey",
+    "motif": "star"
+  },
+  {
+    "id": 486999543,
+    "name": "夜来香",
+    "artists": [
+      "邓丽君"
+    ],
+    "album": "邓丽君4 in 1珍藏集",
+    "duration": 192,
+    "pop": 95,
+    "year": 2003,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love+nature",
+    "scene": "night"
+  },
+  {
+    "id": 1807726235,
+    "name": "天堂岛之歌",
+    "artists": [
+      "蕊蕊蕊蕊！"
+    ],
+    "album": "天堂岛之歌",
+    "duration": 222,
+    "pop": 95,
+    "year": null,
+    "alias": [
+      "翻自 周深"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "mid",
+    "theme": "self"
+  },
+  {
+    "id": 1473854972,
+    "name": "我是你的谁",
+    "artists": [
+      "周深"
+    ],
+    "album": "我是你的谁",
+    "duration": 196,
+    "pop": 95,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love+self",
+    "scene": "rain"
+  },
+  {
+    "id": 864107063,
+    "name": "来不及勇敢",
+    "artists": [
+      "周深"
+    ],
+    "album": "来不及勇敢",
+    "duration": 251,
+    "pop": 95,
+    "year": 2018,
+    "alias": [
+      "电影《昨日青空》青春告白曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "love",
+    "scene": "rain"
+  },
+  {
+    "id": 545350128,
+    "name": "水形物语",
+    "artists": [
+      "周深"
+    ],
+    "album": "水形物语",
+    "duration": 248,
+    "pop": 95,
+    "year": 2018,
+    "alias": [
+      "电影《水形物语》同名推广曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love",
+    "motif": "sea"
+  },
+  {
+    "id": 1436912291,
+    "name": "秦淮景+相思 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "歌手·当打之年 第9期",
+    "duration": 310,
+    "pop": 95,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 1439111144,
+    "name": "自己按门铃自己听 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "歌手·当打之年 第10期",
+    "duration": 269,
+    "pop": 95,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "self"
+  },
+  {
+    "id": 514765774,
+    "name": "蓝色降落伞",
+    "artists": [
+      "周深"
+    ],
+    "album": "深的深",
+    "duration": 236,
+    "pop": 95,
+    "year": 2017,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "self",
+    "scene": "rain"
+  },
+  {
+    "id": 29534838,
+    "name": "贝加尔湖畔 (Live)",
+    "artists": [
+      "周深",
+      "李维"
+    ],
+    "album": "中国好声音第三季 总决赛",
+    "duration": 186,
+    "pop": 95,
+    "year": 2014,
+    "alias": [],
+    "type": "live",
+    "collab": "duet",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love+nature",
+    "scene": "night"
+  },
+  {
+    "id": 473336809,
+    "name": "路边的野花不要采　",
+    "artists": [
+      "邓丽君"
+    ],
+    "album": "世纪10星 - 难忘篇",
+    "duration": 123,
+    "pop": 95,
+    "year": 2005,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love"
+  },
+  {
+    "id": 2101351775,
+    "name": "I'm A Star",
+    "artists": [
+      "周深"
+    ],
+    "album": "I'm A Star (电影《星愿》许愿星之歌)",
+    "duration": 187,
+    "pop": 90,
+    "year": 2023,
+    "alias": [
+      "电影《星愿》许愿星之歌"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "self",
+    "motif": "star"
+  },
+  {
+    "id": 2751477407,
+    "name": "万里晴空",
+    "artists": [
+      "周深"
+    ],
+    "album": "万里晴空",
+    "duration": 228,
+    "pop": 90,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "homeland",
+    "motif": "star"
+  },
+  {
+    "id": 1853698951,
+    "name": "化身孤岛的鲸 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "江苏卫视快手616真心夜晚会专辑",
+    "duration": 261,
+    "pop": 90,
+    "year": 2021,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "self+nature",
+    "motif": "sea"
+  },
+  {
+    "id": 1973884429,
+    "name": "和光同尘",
+    "artists": [
+      "上海音乐出版社"
+    ],
+    "album": "强国有我——中国共产主义青年团成立100周年歌曲专辑",
+    "duration": 103,
+    "pop": 90,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "life+journey"
+  },
+  {
+    "id": 516320327,
+    "name": "浅浅",
+    "artists": [
+      "周深"
+    ],
+    "album": "深的深",
+    "duration": 227,
+    "pop": 90,
+    "year": 2017,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 1500947433,
+    "name": "海上蝶",
+    "artists": [
+      "周深"
+    ],
+    "album": "海上蝶",
+    "duration": 288,
+    "pop": 90,
+    "year": 2020,
+    "alias": [
+      "《阴阳师：百闻牌》游戏剧情主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night",
+    "motif": "sea"
+  },
+  {
+    "id": 516819079,
+    "name": "玫瑰与小鹿 (唱片版)",
+    "artists": [
+      "周深"
+    ],
+    "album": "深的深",
+    "duration": 197,
+    "pop": 90,
+    "year": 2017,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love+self",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 562597286,
+    "name": "等着我",
+    "artists": [
+      "周深"
+    ],
+    "album": "等着我",
+    "duration": 267,
+    "pop": 90,
+    "year": 2018,
+    "alias": [
+      "央视栏目《等着我》同名主题"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 2010218178,
+    "name": "逐月",
+    "artists": [
+      "周深"
+    ],
+    "album": "月歌行 影视原声带",
+    "duration": 190,
+    "pop": 90,
+    "year": 2022,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 1853696530,
+    "name": "大艺术家 (Live)",
+    "artists": [
+      "周深"
+    ],
+    "album": "江苏卫视快手616真心夜晚会专辑",
+    "duration": 178,
+    "pop": 85,
+    "year": 2021,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "high",
+    "theme": "love",
+    "motif": "city"
+  },
+  {
+    "id": 2158156590,
+    "name": "少管我（翻唱热播）",
+    "artists": [
+      "音乐花角"
+    ],
+    "album": "全网年度最火爆翻唱推荐3",
+    "duration": 239,
+    "pop": 85,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "self+journey",
+    "motif": "city"
+  },
+  {
+    "id": 2000371815,
+    "name": "流光",
+    "artists": [
+      "周深"
+    ],
+    "album": "流光",
+    "duration": 246,
+    "pop": 85,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "homeland+life"
+  },
+  {
+    "id": 545829571,
+    "name": "好运来（翻自 祖海）",
+    "artists": [
+      "冯提莫 ",
+      "周深",
+      "格格酱",
+      "纳豆nado"
+    ],
+    "album": "好运来",
+    "duration": 205,
+    "pop": 80,
+    "year": 2018,
+    "alias": [],
+    "type": "studio",
+    "collab": "duet",
+    "mood": "playful",
+    "energy": "high",
+    "theme": "homeland+life"
+  },
+  {
+    "id": 5057942,
+    "name": "Hakuna Matata (From \"The Lion King\"/Soundtrack)",
+    "artists": [
+      "Joseph Williams",
+      "Jason Weaver",
+      "Ernie Sabella",
+      "Nathan Lane"
+    ],
+    "album": "The Lion King",
+    "duration": 213,
+    "pop": 75,
+    "year": 1993,
+    "alias": [
+      "The Lion King"
+    ],
+    "type": "studio",
+    "collab": "duet",
+    "mood": "playful",
+    "energy": "high",
+    "theme": "life+self"
+  },
+  {
+    "id": 2086721714,
+    "name": "浮游（cover：周深）",
+    "artists": [
+      "正鸷"
+    ],
+    "album": "浮游（cover：周深）",
+    "duration": 244,
+    "pop": 75,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "morning",
+    "motif": "sea"
+  },
+  {
+    "id": 2150483774,
+    "name": "奇迹时刻",
+    "artists": [
+      "池年"
+    ],
+    "album": "池年2024年翻唱合辑",
+    "duration": 262,
+    "pop": 70,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "self+life",
+    "motif": "star"
+  },
+  {
+    "id": 2711054082,
+    "name": "花开忘忧 周深",
+    "artists": [
+      "故事外的人"
+    ],
+    "album": "男声宝藏歌曲·78",
+    "duration": 252,
+    "pop": 65,
+    "year": null,
+    "alias": [
+      "深情男声"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love+life"
+  },
+  {
+    "id": 2739856165,
+    "name": "想见到气血满满的你 周深",
+    "artists": [
+      "祺夜"
+    ],
+    "album": "想见到气血满满的你",
+    "duration": 183,
+    "pop": 60,
+    "year": null,
+    "alias": [
+      "男声cover"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "mid",
+    "theme": "self"
+  },
+  {
+    "id": 2733380998,
+    "name": "借过一下（cover周深）",
+    "artists": [
+      "赟珩",
+      "张尽凉",
+      "木宋",
+      "苏婉"
+    ],
+    "album": "借过一下",
+    "duration": 294,
+    "pop": 55,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "duet",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self+journey"
+  },
+  {
+    "id": 2736030678,
+    "name": "天堂岛之歌（cover：周深）",
+    "artists": [
+      "Chin"
+    ],
+    "album": "以前的歌",
+    "duration": 233,
+    "pop": 45,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "mid",
+    "theme": "life",
+    "scene": "rain"
+  },
+  {
+    "id": 1481075797,
+    "name": "情是何物",
+    "artists": [
+      "上河Lin"
+    ],
+    "album": "情是何物",
+    "duration": 284,
+    "pop": 35,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love+farewell",
+    "motif": "mountain"
+  },
+  {
+    "id": 2625347895,
+    "name": "请我不改",
+    "artists": [
+      "青柠苏打"
+    ],
+    "album": "全网超嗨热歌168",
+    "duration": 130,
+    "pop": 35,
+    "year": null,
+    "alias": [
+      "抖腿弹鼓"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "self"
+  },
+  {
+    "id": 541687281,
+    "name": "慢慢喜欢你",
+    "artists": [
+      "莫文蔚"
+    ],
+    "album": "我们在中场相遇",
+    "duration": 221,
+    "pop": 0,
+    "year": 2018,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love"
+  },
+  {
+    "id": 516657140,
+    "name": "遥远的歌",
+    "artists": [
+      "刘惜君"
+    ],
+    "album": "你好，旧时光 连续剧原声带",
+    "duration": 174,
+    "pop": 0,
+    "year": 2017,
+    "alias": [
+      "连续剧《你好，旧时光》片尾曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "farewell",
+    "motif": "star"
+  },
+  {
+    "id": 1411991905,
+    "name": "能解答一切的答案",
+    "artists": [
+      "周深"
+    ],
+    "album": "妙先生 电影原声大碟",
+    "duration": 258,
+    "pop": 0,
+    "year": 2020,
+    "alias": [
+      "电影《妙先生》片尾曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self",
+    "motif": "star"
+  },
+  {
+    "id": 1368028797,
+    "name": "拙慕",
+    "artists": [
+      "周深"
+    ],
+    "album": "拙慕",
+    "duration": 208,
+    "pop": 0,
+    "year": 2019,
+    "alias": [
+      "网络剧《爵迹临界天下》插曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love"
+  },
+  {
+    "id": 516818089,
+    "name": "风景",
+    "artists": [
+      "周深"
+    ],
+    "album": "深的深",
+    "duration": 206,
+    "pop": 0,
+    "year": 2017,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "life+journey",
+    "scene": "rain"
+  },
+  {
+    "id": 2678626355,
+    "name": "消散人潮",
+    "artists": [
+      "周深"
+    ],
+    "album": "北上 电视剧原声带",
+    "duration": 202,
+    "pop": 100,
+    "year": 2025,
+    "alias": [
+      "《北上》电视剧片尾曲/岁月同行主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love+farewell",
+    "motif": "city"
+  },
+  {
+    "id": 864433326,
+    "name": "独白",
+    "artists": [
+      "周深"
+    ],
+    "album": "天乩之白蛇传说 影视原声带",
+    "duration": 248,
+    "pop": 100,
+    "year": 2018,
+    "alias": [
+      "电视剧《天乩之白蛇传说》插曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love+wuxia"
+  },
+  {
+    "id": 1416181167,
+    "name": "可它爱着这个世界",
+    "artists": [
+      "周深"
+    ],
+    "album": "可它爱着这个世界",
+    "duration": 216,
+    "pop": 100,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "life",
+    "motif": "city"
+  },
+  {
+    "id": 2054265929,
+    "name": "芽",
+    "artists": [
+      "周深"
+    ],
+    "album": "种地吧",
+    "duration": 250,
+    "pop": 100,
+    "year": 2023,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "life+nature"
+  },
+  {
+    "id": 3322319846,
+    "name": "时间啊",
+    "artists": [
+      "周深"
+    ],
+    "album": "时间啊",
+    "duration": 290,
+    "pop": 100,
+    "year": null,
+    "alias": [
+      "短剧《家里家外2》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "mid",
+    "theme": "life"
+  },
+  {
+    "id": 1387564796,
+    "name": "避难所/Sanctuary",
+    "artists": [
+      "周深"
+    ],
+    "album": "我在未来等你 电视剧原声专辑",
+    "duration": 196,
+    "pop": 100,
+    "year": 2019,
+    "alias": [
+      "电视剧《我在未来等你》暗恋主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "rain"
+  },
+  {
+    "id": 2735246311,
+    "name": "重逢之约",
+    "artists": [
+      "周深"
+    ],
+    "album": "重逢之约",
+    "duration": 236,
+    "pop": 95,
+    "year": 2025,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "love",
+    "motif": "mountain"
+  },
+  {
+    "id": 1996256615,
+    "name": "焰火",
+    "artists": [
+      "周深"
+    ],
+    "album": "点燃我，温暖你 影视原声专辑",
+    "duration": 284,
+    "pop": 95,
+    "year": 2022,
+    "alias": [
+      "电视剧《点燃我，温暖你》主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "love",
+    "scene": "night",
+    "motif": "city"
+  },
+  {
+    "id": 2701967430,
+    "name": "归来 (电视剧《归队》主题曲)",
+    "artists": [
+      "周深"
+    ],
+    "album": "归来 (电视剧《归队》主题曲)",
+    "duration": 241,
+    "pop": 95,
+    "year": 2025,
+    "alias": [
+      "电视剧《归队》主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "homeland+journey",
+    "motif": "mountain"
+  },
+  {
+    "id": 1993358256,
+    "name": "奔向你",
+    "artists": [
+      "周深"
+    ],
+    "album": "“逐梦苍穹飞天30年”原声专辑",
+    "duration": 276,
+    "pop": 95,
+    "year": null,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "journey+self",
+    "motif": "star"
+  },
+  {
+    "id": 1820150409,
+    "name": "望 (五福情人节特别版)",
+    "artists": [
+      "周深"
+    ],
+    "album": "望",
+    "duration": 220,
+    "pop": 95,
+    "year": 2021,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 1459928972,
+    "name": "影",
+    "artists": [
+      "周深"
+    ],
+    "album": "锦绣南歌 电视剧原声带",
+    "duration": 246,
+    "pop": 95,
+    "year": null,
+    "alias": [
+      "电视剧《锦绣南歌》情感主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 2163335346,
+    "name": "去明天",
+    "artists": [
+      "周深"
+    ],
+    "album": "去明天",
+    "duration": 261,
+    "pop": 95,
+    "year": 2024,
+    "alias": [
+      "哔哩哔哩2024毕业歌"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "farewell",
+    "scene": "morning"
+  },
+  {
+    "id": 1938306786,
+    "name": "征途",
+    "artists": [
+      "周深"
+    ],
+    "album": "征途",
+    "duration": 263,
+    "pop": 95,
+    "year": null,
+    "alias": [
+      "《了不起的征途》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "journey",
+    "scene": "night",
+    "motif": "star+mountain"
+  },
+  {
+    "id": 1443928242,
+    "name": "暗示",
+    "artists": [
+      "周深"
+    ],
+    "album": "暗示",
+    "duration": 283,
+    "pop": 95,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 36229078,
+    "name": "叶子",
+    "artists": [
+      "周深"
+    ],
+    "album": "回味",
+    "duration": 323,
+    "pop": 95,
+    "year": 2015,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "self"
+  },
+  {
+    "id": 2634533221,
+    "name": "一生一瞬",
+    "artists": [
+      "周深"
+    ],
+    "album": "七夜雪 电视剧影视原声带",
+    "duration": 265,
+    "pop": 95,
+    "year": 2024,
+    "alias": [
+      "电视剧《七夜雪》雪落无憾主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "mid",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 3316971846,
+    "name": "天海一心",
+    "artists": [
+      "周深"
+    ],
+    "album": "天海一心",
+    "duration": 257,
+    "pop": 95,
+    "year": null,
+    "alias": [
+      "第十五届全国运动会开幕式主题歌 舒楠监制 官方正式版"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "mid",
+    "theme": "life",
+    "motif": "sea"
+  },
+  {
+    "id": 1813888105,
+    "name": "归处",
+    "artists": [
+      "周深"
+    ],
+    "album": "归处",
+    "duration": 250,
+    "pop": 95,
+    "year": 2021,
+    "alias": [
+      "电影《侍神令》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "high",
+    "theme": "love"
+  },
+  {
+    "id": 1448533371,
+    "name": "拂衣归",
+    "artists": [
+      "周深"
+    ],
+    "album": "拂衣归",
+    "duration": 286,
+    "pop": 95,
+    "year": null,
+    "alias": [
+      "《秦时明月》张良角色曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "wuxia",
+    "scene": "night"
+  },
+  {
+    "id": 2728151414,
+    "name": "遗失的日子",
+    "artists": [
+      "周深"
+    ],
+    "album": "小深情",
+    "duration": 204,
+    "pop": 95,
+    "year": 2025,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "self"
+  },
+  {
+    "id": 1387138723,
+    "name": "不再流浪",
+    "artists": [
+      "周深"
+    ],
+    "album": "不再流浪",
+    "duration": 208,
+    "pop": 95,
+    "year": 2019,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "journey+homeland",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 558377231,
+    "name": "花开",
+    "artists": [
+      "周深"
+    ],
+    "album": "花开",
+    "duration": 325,
+    "pop": 95,
+    "year": 2018,
+    "alias": [
+      "周深2018巡回演唱会宣传曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love+farewell"
+  },
+  {
+    "id": 1401095609,
+    "name": "过尽千帆",
+    "artists": [
+      "周深"
+    ],
+    "album": "过尽千帆",
+    "duration": 232,
+    "pop": 95,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "life",
+    "scene": "night",
+    "motif": "sea"
+  },
+  {
+    "id": 1325897862,
+    "name": "缘起",
+    "artists": [
+      "周深"
+    ],
+    "album": "缘起",
+    "duration": 248,
+    "pop": 95,
+    "year": 2018,
+    "alias": [
+      "电影《白蛇：缘起》推广曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love+wuxia",
+    "scene": "night",
+    "motif": "mountain"
+  },
+  {
+    "id": 2155538474,
+    "name": "周 Outro",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 233,
+    "pop": 95,
+    "year": 2024,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "low",
+    "theme": "self"
+  },
+  {
+    "id": 2140776005,
+    "name": "深 Intro",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 54,
+    "pop": 90,
+    "year": 2024,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "low",
+    "theme": "self"
+  },
+  {
+    "id": 2643832075,
+    "name": "La Danza Del Dios Sol",
+    "artists": [
+      "周深"
+    ],
+    "album": "太阳升起的舞蹈",
+    "duration": 170,
+    "pop": 90,
+    "year": 2024,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "high",
+    "theme": "homeland",
+    "motif": "mountain"
+  },
+  {
+    "id": 444356086,
+    "name": "好好（Cover五月天）",
+    "artists": [
+      "周深"
+    ],
+    "album": "好好（Cover五月天）",
+    "duration": 237,
+    "pop": 90,
+    "year": 2016,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "farewell+life"
+  },
+  {
+    "id": 1433984099,
+    "name": "有一件美好的事情将要发生",
+    "artists": [
+      "周深"
+    ],
+    "album": "有一件美好的事情将要发生",
+    "duration": 261,
+    "pop": 90,
+    "year": null,
+    "alias": [
+      "影视剧《不完美的她》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self+journey",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 1816018288,
+    "name": "茫茫星河",
+    "artists": [
+      "周深"
+    ],
+    "album": "玲珑 电视原声带",
+    "duration": 305,
+    "pop": 90,
+    "year": null,
+    "alias": [
+      " 电视剧《玲珑》主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 28947060,
+    "name": "胆小鬼",
+    "artists": [
+      "周深"
+    ],
+    "album": "网易云音乐 只听真声音（第三期）",
+    "duration": 255,
+    "pop": 90,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 3334005742,
+    "name": "风起流年(电视剧《风起西州》主题曲)",
+    "artists": [
+      "周深"
+    ],
+    "album": "风起西州 电视剧原声大碟",
+    "duration": 217,
+    "pop": 90,
+    "year": 2026,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "wuxia+love",
+    "scene": "night"
+  },
+  {
+    "id": 1805044099,
+    "name": "江湖觅知音",
+    "artists": [
+      "周深"
+    ],
+    "album": "江湖觅知音",
+    "duration": 183,
+    "pop": 90,
+    "year": null,
+    "alias": [
+      "《新笑傲江湖》手游一周年主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "high",
+    "theme": "wuxia+self"
+  },
+  {
+    "id": 2711662982,
+    "name": "借给我一盒火柴",
+    "artists": [
+      "周深"
+    ],
+    "album": "埃博拉前线 电视剧原声带",
+    "duration": 196,
+    "pop": 90,
+    "year": 2025,
+    "alias": [
+      "《埃博拉前线》电视剧主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "farewell+homeland",
+    "motif": "sea"
+  },
+  {
+    "id": 514055820,
+    "name": "何处是天涯",
+    "artists": [
+      "周深"
+    ],
+    "album": "何处是天涯",
+    "duration": 251,
+    "pop": 90,
+    "year": 2017,
+    "alias": [
+      "电影《凤皇传》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "journey",
+    "scene": "night"
+  },
+  {
+    "id": 2161096554,
+    "name": "三餐四季",
+    "artists": [
+      "周深"
+    ],
+    "album": "三餐四季",
+    "duration": 260,
+    "pop": 90,
+    "year": 2024,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "life"
+  },
+  {
+    "id": 516818090,
+    "name": "一缕执念",
+    "artists": [
+      "周深"
+    ],
+    "album": "深的深",
+    "duration": 243,
+    "pop": 90,
+    "year": 2017,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "motif": "mountain"
+  },
+  {
+    "id": 1458745389,
+    "name": "天地为念",
+    "artists": [
+      "周深"
+    ],
+    "album": "天宝伏妖录",
+    "duration": 312,
+    "pop": 90,
+    "year": null,
+    "alias": [
+      "《天宝伏妖录》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "high",
+    "theme": "wuxia+love"
+  },
+  {
+    "id": 2059804848,
+    "name": "如许",
+    "artists": [
+      "周深"
+    ],
+    "album": "如许",
+    "duration": 221,
+    "pop": 90,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "homeland",
+    "motif": "mountain"
+  },
+  {
+    "id": 1913523466,
+    "name": "回到你身边",
+    "artists": [
+      "周深"
+    ],
+    "album": "回到你身边",
+    "duration": 245,
+    "pop": 90,
+    "year": null,
+    "alias": [
+      "电影《奇迹·笨小孩》新愿曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self",
+    "scene": "night"
+  },
+  {
+    "id": 1941639306,
+    "name": "照耀星河",
+    "artists": [
+      "周深"
+    ],
+    "album": "良辰好景知几何 电视剧原声带",
+    "duration": 267,
+    "pop": 90,
+    "year": 2022,
+    "alias": [
+      "电视剧《良辰好景知几何》主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 1870390705,
+    "name": "夏日友晴天",
+    "artists": [
+      "周深"
+    ],
+    "album": "夏日友晴天",
+    "duration": 209,
+    "pop": 90,
+    "year": 2021,
+    "alias": [
+      "电影《夏日友晴天》中文主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "high",
+    "theme": "life",
+    "motif": "sea"
+  },
+  {
+    "id": 1855423872,
+    "name": "玦恋",
+    "artists": [
+      "周深"
+    ],
+    "album": "千古玦尘 电视剧影视原声带",
+    "duration": 102,
+    "pop": 90,
+    "year": 2021,
+    "alias": [
+      "电视剧《千古玦尘》主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love+wuxia"
+  },
+  {
+    "id": 2117778102,
+    "name": "繁星璀璨的天空",
+    "artists": [
+      "周深"
+    ],
+    "album": "",
+    "duration": 241,
+    "pop": 90,
+    "year": 2021,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "homeland",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 29737762,
+    "name": "你被写在我的歌里",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 270,
+    "pop": 90,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "love+self"
+  },
+  {
+    "id": 2095586615,
+    "name": "繁花依旧",
+    "artists": [
+      "周深"
+    ],
+    "album": "Rest Of Your Life",
+    "duration": 281,
+    "pop": 90,
+    "year": 2023,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "homeland"
+  },
+  {
+    "id": 1920941709,
+    "name": "可梦",
+    "artists": [
+      "周深"
+    ],
+    "album": "可梦",
+    "duration": 269,
+    "pop": 90,
+    "year": null,
+    "alias": [
+      "宝可梦25周年纪念曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love+wuxia"
+  },
+  {
+    "id": 1819207025,
+    "name": "我在这 挺好的",
+    "artists": [
+      "周深"
+    ],
+    "album": "我在这 挺好的",
+    "duration": 160,
+    "pop": 90,
+    "year": 2021,
+    "alias": [
+      "2021春节公益曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "homeland"
+  },
+  {
+    "id": 1300381897,
+    "name": "没有说完的故事",
+    "artists": [
+      "周深"
+    ],
+    "album": "美食大冒险 原声带",
+    "duration": 274,
+    "pop": 85,
+    "year": 2018,
+    "alias": [
+      "动画电影《美食大冒险之英雄烩》片尾曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "farewell",
+    "motif": "sea"
+  },
+  {
+    "id": 2643835316,
+    "name": "太阳升起的舞蹈",
+    "artists": [
+      "周深"
+    ],
+    "album": "太阳升起的舞蹈",
+    "duration": 170,
+    "pop": 85,
+    "year": 2024,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "life",
+    "scene": "morning"
+  },
+  {
+    "id": 1862569739,
+    "name": "跳舞的月光",
+    "artists": [
+      "周深"
+    ],
+    "album": "燃野少年的天空 影视原声大碟",
+    "duration": 207,
+    "pop": 85,
+    "year": 2021,
+    "alias": [
+      "电影《燃野少年的天空》情感主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 29818791,
+    "name": "Let It Go (九语男版)",
+    "artists": [
+      "周深"
+    ],
+    "album": "Let It Go (九语男版)",
+    "duration": 223,
+    "pop": 85,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "self",
+    "motif": "mountain"
+  },
+  {
+    "id": 2070997640,
+    "name": "爱达未来",
+    "artists": [
+      "周深"
+    ],
+    "album": "杭州亚运会歌曲集",
+    "duration": 176,
+    "pop": 85,
+    "year": 2023,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "life",
+    "motif": "sea"
+  },
+  {
+    "id": 1941639510,
+    "name": "彼岸花",
+    "artists": [
+      "周深"
+    ],
+    "album": "问天录 电视原声专辑",
+    "duration": 257,
+    "pop": 85,
+    "year": null,
+    "alias": [
+      "电视剧《问天录》主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love+wuxia"
+  },
+  {
+    "id": 2009003471,
+    "name": "人间星河",
+    "artists": [
+      "周深"
+    ],
+    "album": "人间星河",
+    "duration": 234,
+    "pop": 85,
+    "year": null,
+    "alias": [
+      "《破晓东方》电视剧主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "homeland",
+    "motif": "star"
+  },
+  {
+    "id": 1325897863,
+    "name": "缘起 (前世今生版)",
+    "artists": [
+      "周深"
+    ],
+    "album": "缘起",
+    "duration": 263,
+    "pop": 85,
+    "year": 2018,
+    "alias": [
+      "电影《白蛇：缘起》推广曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "wuxia+love",
+    "scene": "night",
+    "motif": "mountain"
+  },
+  {
+    "id": 2002313610,
+    "name": "奇遇乐章：迪士尼动画挚爱组曲",
+    "artists": [
+      "周深"
+    ],
+    "album": "奇遇乐章：迪士尼动画挚爱组曲",
+    "duration": 394,
+    "pop": 85,
+    "year": 2022,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "mid",
+    "theme": "love",
+    "motif": "star"
+  },
+  {
+    "id": 1348548947,
+    "name": "此生惟你",
+    "artists": [
+      "周深"
+    ],
+    "album": "倚天屠龙记 电视剧影视原声大碟",
+    "duration": 306,
+    "pop": 85,
+    "year": 2019,
+    "alias": [
+      "电视剧《倚天屠龙记》插曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "wuxia+love"
+  },
+  {
+    "id": 1463083548,
+    "name": "荒原星火",
+    "artists": [
+      "周深"
+    ],
+    "album": "荒原星火",
+    "duration": 254,
+    "pop": 80,
+    "year": null,
+    "alias": [
+      "《古剑奇谭网络版》2020年度版本主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "self"
+  },
+  {
+    "id": 2078088362,
+    "name": "同心圆",
+    "artists": [
+      "周深"
+    ],
+    "album": "广州南沙城市形象宣传优秀原创作品",
+    "duration": 296,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "homeland",
+    "motif": "city"
+  },
+  {
+    "id": 1397449049,
+    "name": "东游",
+    "artists": [
+      "周深"
+    ],
+    "album": "东游 电影原声带",
+    "duration": 247,
+    "pop": 80,
+    "year": null,
+    "alias": [
+      "电影《东游》同名主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "journey+love",
+    "scene": "night",
+    "motif": "sea"
+  },
+  {
+    "id": 2619394100,
+    "name": "非遗里的中国",
+    "artists": [
+      "周深"
+    ],
+    "album": "非遗里的中国",
+    "duration": 221,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "homeland+life"
+  },
+  {
+    "id": 29737757,
+    "name": "P.S. 我爱你",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 261,
+    "pop": 80,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 2004657578,
+    "name": "出场",
+    "artists": [
+      "周深"
+    ],
+    "album": "出场 (中国冰雪 音乐专辑)",
+    "duration": 266,
+    "pop": 80,
+    "year": 2022,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "self+journey"
+  },
+  {
+    "id": 516823065,
+    "name": "迎刃",
+    "artists": [
+      "周深"
+    ],
+    "album": "深的深",
+    "duration": 278,
+    "pop": 80,
+    "year": 2017,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 1922623139,
+    "name": "梦想指路",
+    "artists": [
+      "周深"
+    ],
+    "album": "梦想指路",
+    "duration": 273,
+    "pop": 80,
+    "year": 2022,
+    "alias": [
+      "冬奥主题宣传曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "self+journey",
+    "motif": "mountain"
+  },
+  {
+    "id": 516827032,
+    "name": "哥哥",
+    "artists": [
+      "周深"
+    ],
+    "album": "深的深",
+    "duration": 272,
+    "pop": 80,
+    "year": 2017,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "life",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 2050638345,
+    "name": "只为真相",
+    "artists": [
+      "周深"
+    ],
+    "album": "真相 网剧原声音乐",
+    "duration": 262,
+    "pop": 80,
+    "year": 2021,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "high",
+    "theme": "self+life",
+    "scene": "night"
+  },
+  {
+    "id": 1962964561,
+    "name": "万里挑一",
+    "artists": [
+      "周深"
+    ],
+    "album": "关于唐医生的一切 电视原声带",
+    "duration": 223,
+    "pop": 80,
+    "year": 2022,
+    "alias": [
+      "《关于唐医生的一切》电视剧主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "love",
+    "motif": "star"
+  },
+  {
+    "id": 1485103444,
+    "name": "幸福里",
+    "artists": [
+      "周深"
+    ],
+    "album": "幸福里的故事 电视原声带",
+    "duration": 294,
+    "pop": 80,
+    "year": null,
+    "alias": [
+      "电视剧《幸福里的故事》片尾曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "life+homeland",
+    "scene": "morning",
+    "motif": "city"
+  },
+  {
+    "id": 1407599316,
+    "name": "念念有词",
+    "artists": [
+      "周深"
+    ],
+    "album": "念念有词",
+    "duration": 205,
+    "pop": 80,
+    "year": 2019,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 1404730216,
+    "name": "我的祖国",
+    "artists": [
+      "周深"
+    ],
+    "album": "时光的旋律 第二季",
+    "duration": 155,
+    "pop": 80,
+    "year": null,
+    "alias": [
+      "时光的旋律第一期"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "homeland"
+  },
+  {
+    "id": 1909604149,
+    "name": "你是我的城",
+    "artists": [
+      "周深"
+    ],
+    "album": "你是我的城",
+    "duration": 326,
+    "pop": 80,
+    "year": 2022,
+    "alias": [
+      "电视剧《完美伴侣》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night",
+    "motif": "city"
+  },
+  {
+    "id": 554245290,
+    "name": "无关",
+    "artists": [
+      "周深"
+    ],
+    "album": "无关",
+    "duration": 228,
+    "pop": 80,
+    "year": 2018,
+    "alias": [
+      "电影《幕后玩家》推广曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "farewell+love"
+  },
+  {
+    "id": 1845996283,
+    "name": "交换",
+    "artists": [
+      "周深"
+    ],
+    "album": "乌鸦小姐与蜥蜴先生 影视原声带",
+    "duration": 257,
+    "pop": 80,
+    "year": 2021,
+    "alias": [
+      "网剧《乌鸦小姐与蜥蜴先生》主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love+farewell"
+  },
+  {
+    "id": 2065618393,
+    "name": "同行同往",
+    "artists": [
+      "周深"
+    ],
+    "album": "领航新时代",
+    "duration": 220,
+    "pop": 80,
+    "year": 2022,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "homeland+life"
+  },
+  {
+    "id": 458995246,
+    "name": "回声",
+    "artists": [
+      "周深"
+    ],
+    "album": "回声",
+    "duration": 235,
+    "pop": 75,
+    "year": 2017,
+    "alias": [
+      "电视剧《那片星空那片海》片尾曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "motif": "sea"
+  },
+  {
+    "id": 516819080,
+    "name": "白墙",
+    "artists": [
+      "周深"
+    ],
+    "album": "深的深",
+    "duration": 194,
+    "pop": 75,
+    "year": 2017,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "self"
+  },
+  {
+    "id": 1309903374,
+    "name": "梦回神都",
+    "artists": [
+      "周深"
+    ],
+    "album": "神都夜行录",
+    "duration": 348,
+    "pop": 75,
+    "year": 2018,
+    "alias": [
+      "游戏《神都夜行录》宣传曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "high",
+    "theme": "wuxia",
+    "scene": "night"
+  },
+  {
+    "id": 424262164,
+    "name": "临安初雨",
+    "artists": [
+      "周深"
+    ],
+    "album": "临安初雨",
+    "duration": 185,
+    "pop": 75,
+    "year": 2016,
+    "alias": [
+      "手游《水浒Q传》主题曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "journey",
+    "scene": "rain",
+    "motif": "mountain"
+  },
+  {
+    "id": 2129523432,
+    "name": "渴望遇见",
+    "artists": [
+      "周深"
+    ],
+    "album": "谁都渴望遇见你 网台剧音乐原声带",
+    "duration": 307,
+    "pop": 75,
+    "year": 2024,
+    "alias": [
+      "《谁都渴望遇见你》网台剧主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "love",
+    "motif": "star"
+  },
+  {
+    "id": 1371071599,
+    "name": "拙慕",
+    "artists": [
+      "周深"
+    ],
+    "album": "爵迹临界天下 影视剧原声带",
+    "duration": 208,
+    "pop": 75,
+    "year": null,
+    "alias": [
+      "网络剧《爵迹临界天下》插曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love"
+  },
+  {
+    "id": 2015604081,
+    "name": "心归处是吾乡",
+    "artists": [
+      "周深"
+    ],
+    "album": "心归处是吾乡",
+    "duration": 191,
+    "pop": 75,
+    "year": null,
+    "alias": [
+      "2023春节公益曲"
+    ],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "mid",
+    "theme": "homeland",
+    "scene": "commute"
+  },
+  {
+    "id": 574925689,
+    "name": "梦留别",
+    "artists": [
+      "周深"
+    ],
+    "album": "梦留别",
+    "duration": 287,
+    "pop": 75,
+    "year": 2018,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "farewell+wuxia",
+    "motif": "star"
+  },
+  {
+    "id": 516819081,
+    "name": "妳 (唱片版)",
+    "artists": [
+      "周深"
+    ],
+    "album": "深的深",
+    "duration": 232,
+    "pop": 75,
+    "year": 2017,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "self",
+    "motif": "sea"
+  },
+  {
+    "id": 29737760,
+    "name": "清平调",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 125,
+    "pop": 70,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 29737768,
+    "name": "愿",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 235,
+    "pop": 70,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love+journey",
+    "motif": "mountain"
+  },
+  {
+    "id": 32063409,
+    "name": "好听",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 216,
+    "pop": 70,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 29737759,
+    "name": "Burning",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 242,
+    "pop": 70,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 1914577922,
+    "name": "像鸟儿一样",
+    "artists": [
+      "周深"
+    ],
+    "album": "对手 影视原声带",
+    "duration": 203,
+    "pop": 70,
+    "year": 2022,
+    "alias": [
+      "《对手》影视剧主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "love+life",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 29737767,
+    "name": "Criminal",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 222,
+    "pop": 70,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 29737755,
+    "name": "美错",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 158,
+    "pop": 70,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 1996523843,
+    "name": "茫茫星河 (电视剧《玲珑》主题曲)",
+    "artists": [
+      "周深"
+    ],
+    "album": "2022秋天的回忆",
+    "duration": 305,
+    "pop": 65,
+    "year": 2022,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 29737756,
+    "name": "Rather Be",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 241,
+    "pop": 65,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "mid",
+    "theme": "love+journey"
+  },
+  {
+    "id": 474574504,
+    "name": "黎明的翅膀",
+    "artists": [
+      "周深"
+    ],
+    "album": "阿拉德：宿命之门 DNF动画原声带",
+    "duration": 252,
+    "pop": 65,
+    "year": 2017,
+    "alias": [
+      "动画《阿拉德：宿命之门》片尾曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "self+journey",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 29737765,
+    "name": "Love You Like A Love Song",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 187,
+    "pop": 65,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 2005994027,
+    "name": "今天是你的生日，中国",
+    "artists": [
+      "周深"
+    ],
+    "album": "百年",
+    "duration": 242,
+    "pop": 65,
+    "year": 2021,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "homeland"
+  },
+  {
+    "id": 1941206905,
+    "name": "卿卿",
+    "artists": [
+      "周深"
+    ],
+    "album": "祝卿好 影视剧原声带",
+    "duration": 271,
+    "pop": 65,
+    "year": 2022,
+    "alias": [
+      "影视剧《祝卿好》主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 31209680,
+    "name": "Намалюю тобі зорі",
+    "artists": [
+      "周深"
+    ],
+    "album": "最新热歌慢摇94",
+    "duration": 189,
+    "pop": 65,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love",
+    "motif": "star"
+  },
+  {
+    "id": 33233406,
+    "name": "放心去飞",
+    "artists": [
+      "周深"
+    ],
+    "album": "放心去飞",
+    "duration": 230,
+    "pop": 65,
+    "year": 2015,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "farewell+journey"
+  },
+  {
+    "id": 555942909,
+    "name": "无关",
+    "artists": [
+      "周深"
+    ],
+    "album": "幕后玩家 原声专辑",
+    "duration": 228,
+    "pop": 65,
+    "year": 2018,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": 29737758,
+    "name": "星象仪",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 309,
+    "pop": 65,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "farewell",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 29737766,
+    "name": "不要怕",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 412,
+    "pop": 60,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "low",
+    "theme": "homeland",
+    "motif": "mountain"
+  },
+  {
+    "id": 36229077,
+    "name": "烦",
+    "artists": [
+      "周深"
+    ],
+    "album": "回味",
+    "duration": 244,
+    "pop": 55,
+    "year": 2015,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "high",
+    "theme": "love"
+  },
+  {
+    "id": 29737763,
+    "name": "PONPONPON",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 288,
+    "pop": 55,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "high",
+    "theme": "self"
+  },
+  {
+    "id": 31877364,
+    "name": "放心去飞",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 230,
+    "pop": 55,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "farewell+journey"
+  },
+  {
+    "id": 1823972801,
+    "name": "自己按门铃自己听 (纯享版)",
+    "artists": [
+      "周深"
+    ],
+    "album": "创造营2021 第一期上 (纯享版)",
+    "duration": 128,
+    "pop": 50,
+    "year": 2021,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "self",
+    "scene": "night"
+  },
+  {
+    "id": 2129522472,
+    "name": "渴望遇见（情感版）",
+    "artists": [
+      "周深"
+    ],
+    "album": "谁都渴望遇见你 网台剧音乐原声带",
+    "duration": 307,
+    "pop": 50,
+    "year": 2024,
+    "alias": [
+      "《谁都渴望遇见你》网台剧主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "motif": "star"
+  },
+  {
+    "id": 1980223069,
+    "name": "幸褔里 (电视剧《幸福里的故事》片尾曲)",
+    "artists": [
+      "周深"
+    ],
+    "album": "月圆时思念",
+    "duration": 294,
+    "pop": 50,
+    "year": 2022,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "homeland",
+    "scene": "morning"
+  },
+  {
+    "id": 1911183499,
+    "name": "最好的礼物",
+    "artists": [
+      "周深"
+    ],
+    "album": "八角亭谜雾  影视原声带",
+    "duration": 266,
+    "pop": 50,
+    "year": 2021,
+    "alias": [
+      "连续剧《八角亭谜雾》主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "low",
+    "theme": "life",
+    "scene": "morning"
+  },
+  {
+    "id": 29737764,
+    "name": "姐姐 (Mix Version)",
+    "artists": [
+      "周深"
+    ],
+    "album": "卡布翻唱集锦",
+    "duration": 203,
+    "pop": 45,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "high",
+    "theme": "love"
+  },
+  {
+    "id": 1855423873,
+    "name": "玦恋 (哼唱版)",
+    "artists": [
+      "周深"
+    ],
+    "album": "千古玦尘 电视剧影视原声带",
+    "duration": 76,
+    "pop": 45,
+    "year": 2021,
+    "alias": [
+      "电视剧《千古玦尘》主题曲"
+    ],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "wuxia"
+  },
+  {
+    "id": 2109093912,
+    "name": "念念有词",
+    "artists": [
+      "周深"
+    ],
+    "album": "词曲向 | 一念红尘一念情",
+    "duration": 205,
+    "pop": 35,
+    "year": 2023,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "mid",
+    "theme": "love"
+  },
+  {
+    "id": 2010766101,
+    "name": "有一件美好的事情将要发生 (影视剧《不完美的她》主题曲)",
+    "artists": [
+      "周深"
+    ],
+    "album": "新年许愿池",
+    "duration": 261,
+    "pop": 30,
+    "year": 2023,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "life+journey",
+    "motif": "star"
+  },
+  {
+    "id": 2050638371,
+    "name": "你是我的城",
+    "artists": [
+      "周深"
+    ],
+    "album": "完美伴侣 电视剧原声带",
+    "duration": 326,
+    "pop": 25,
+    "year": 2023,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night",
+    "motif": "city"
+  },
+  {
+    "id": 2009946427,
+    "name": "茫茫星河 (电视剧《玲珑》主题曲)",
+    "artists": [
+      "周深"
+    ],
+    "album": "冬日暖心情歌",
+    "duration": 305,
+    "pop": 25,
+    "year": 2023,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "mid",
+    "theme": "love",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 29393415,
+    "name": "不要怕",
+    "artists": [
+      "周深"
+    ],
+    "album": "热门华语238",
+    "duration": 413,
+    "pop": 25,
+    "year": 2014,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "mid",
+    "theme": "self",
+    "scene": "rain"
+  },
+  {
+    "id": 2010766103,
+    "name": "幸褔里 (电视剧《幸福里的故事》片尾曲)",
+    "artists": [
+      "周深"
+    ],
+    "album": "新年许愿池",
+    "duration": 294,
+    "pop": 20,
+    "year": 2023,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "homeland+life",
+    "scene": "morning"
+  },
+  {
+    "id": 2008193451,
+    "name": "有一件美好的事情将要发生 (影视剧《不完美的她》主题曲)",
+    "artists": [
+      "周深"
+    ],
+    "album": "纯真博物馆",
+    "duration": 261,
+    "pop": 20,
+    "year": 2023,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self+love",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 3319363391,
+    "name": "有一件美好的事情将要发生",
+    "artists": [
+      "周深"
+    ],
+    "album": "我们的主题曲Vol.3",
+    "duration": 261,
+    "pop": 15,
+    "year": 2020,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self+love",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": 3319363387,
+    "name": "幸福里",
+    "artists": [
+      "周深"
+    ],
+    "album": "我们的主题曲Vol.3",
+    "duration": 294,
+    "pop": 15,
+    "year": 2020,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "homeland+life",
+    "scene": "morning"
+  },
+  {
+    "id": 1318288965,
+    "name": "青春有悔",
+    "artists": [
+      "周深"
+    ],
+    "album": "我的小伙伴之青春没烦恼 舞台剧专辑",
+    "duration": 193,
+    "pop": 5,
+    "year": 2018,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "self+farewell"
+  },
+  {
+    "id": "0004SGwr3j7Yrv",
+    "name": "月弯弯",
+    "artists": [
+      "王晰",
+      "周深"
+    ],
+    "album": "声入人心 第11期",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "duet",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": "004bCKjj00HjKg",
+    "name": "不见就散",
+    "artists": [
+      "李克勤",
+      "周深"
+    ],
+    "album": "不见就散",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "duet",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love+farewell"
+  },
+  {
+    "id": "000moMkm4HLtME",
+    "name": "永恒孤独",
+    "artists": [
+      "周深"
+    ],
+    "album": "三体 电视剧影视原声带",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "self",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": "003gG3oH2gKIAF",
+    "name": "奉时光予你",
+    "artists": [
+      "周深"
+    ],
+    "album": "奉时光予你",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self+life"
+  },
+  {
+    "id": "0026YhRj1p6GFt",
+    "name": "冰凌花",
+    "artists": [
+      "周深"
+    ],
+    "album": "异人之下之决战！碧游村 网络剧影视原声专辑",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "wuxia+self"
+  },
+  {
+    "id": "003qtRbL1hs1kd",
+    "name": "那片海",
+    "artists": [
+      "李克勤",
+      "周深"
+    ],
+    "album": "中国梦之声·我们的歌 第9期",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "duet",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night",
+    "motif": "sea"
+  },
+  {
+    "id": "003qYm8S1UPy5H",
+    "name": "桂花谣",
+    "artists": [
+      "周深"
+    ],
+    "album": "长安的荔枝 影视原声带",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "homeland+journey",
+    "scene": "night"
+  },
+  {
+    "id": "001xgLYf1gcdX3",
+    "name": "等光来",
+    "artists": [
+      "周深"
+    ],
+    "album": "等光来",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "life",
+    "scene": "night"
+  },
+  {
+    "id": "004Ws2fO4HXbKd",
+    "name": "扑通扑通",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划2 第6期",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "mid",
+    "theme": "love",
+    "motif": "sea"
+  },
+  {
+    "id": "001fqYZt4WHHIg",
+    "name": "背着山的人",
+    "artists": [
+      "周深"
+    ],
+    "album": "我的山与海 影视原声带",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "life",
+    "motif": "mountain"
+  },
+  {
+    "id": "003ms8cq2bGiKG",
+    "name": "Crush",
+    "artists": [
+      "周深"
+    ],
+    "album": "陷入我们的热恋 影视原声带",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "love",
+    "scene": "night",
+    "motif": "star"
+  },
+  {
+    "id": "001yPlwE0XaEGK",
+    "name": "心同此愿",
+    "artists": [
+      "周深"
+    ],
+    "album": "心同此愿",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "homeland",
+    "motif": "star"
+  },
+  {
+    "id": "001C8UAi1Tc257",
+    "name": "我的对",
+    "artists": [
+      "周深"
+    ],
+    "album": "刺杀小说家2 电影原声带",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "high",
+    "theme": "self"
+  },
+  {
+    "id": "002WAUDV2CwHe2",
+    "name": "生活总该迎着光亮",
+    "artists": [
+      "周深"
+    ],
+    "album": "乔家的儿女 电视剧原声带",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "life",
+    "scene": "morning"
+  },
+  {
+    "id": "003PESX73p6nUI",
+    "name": "聊聊",
+    "artists": [
+      "周深"
+    ],
+    "album": "聊聊",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": "002Od4YI4Y4cC7",
+    "name": "热烈盛开",
+    "artists": [
+      "周深"
+    ],
+    "album": "热烈盛开",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self"
+  },
+  {
+    "id": "003QZBL52OKq3G",
+    "name": "好风起",
+    "artists": [
+      "周深"
+    ],
+    "album": "好风起",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self"
+  },
+  {
+    "id": "004czGF42WSgko",
+    "name": "花开忘忧",
+    "artists": [
+      "周深"
+    ],
+    "album": "花开忘忧",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "love"
+  },
+  {
+    "id": "003aHwoB1aRrsw",
+    "name": "想见到气血满满的你",
+    "artists": [
+      "周深"
+    ],
+    "album": "想见到气血满满的你",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love"
+  },
+  {
+    "id": "004VCyBy391azx",
+    "name": "吉量",
+    "artists": [
+      "周深"
+    ],
+    "album": "吉量",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "solemn",
+    "energy": "mid",
+    "theme": "wuxia"
+  },
+  {
+    "id": "001gC4rn0eaTIA",
+    "name": "家乡人",
+    "artists": [
+      "毛不易",
+      "周深"
+    ],
+    "album": "2023中央广播电视总台元宵晚会",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "duet",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "homeland"
+  },
+  {
+    "id": "001DOs0n2E7ttc",
+    "name": "铃芽之旅",
+    "artists": [
+      "周深"
+    ],
+    "album": "铃芽之旅",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "journey",
+    "motif": "star"
+  },
+  {
+    "id": "002RU1we0BuhyA",
+    "name": "My Only",
+    "artists": [
+      "周深"
+    ],
+    "album": "开端 电视剧原声带",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "ost",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "low",
+    "theme": "love",
+    "scene": "night"
+  },
+  {
+    "id": "000GWH0d0fWCzb",
+    "name": "红星闪闪亮",
+    "artists": [
+      "周深"
+    ],
+    "album": "红星闪闪亮",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "homeland",
+    "motif": "mountain"
+  },
+  {
+    "id": "001EnuSb0TyScS",
+    "name": "颠倒之间",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划 第2期",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "self"
+  },
+  {
+    "id": "0022lxsJ1BQZGe",
+    "name": "沉默的羔羊",
+    "artists": [
+      "周深"
+    ],
+    "album": "音乐缘计划 第1期",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "live",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "self",
+    "scene": "night"
+  },
+  {
+    "id": "002Xjn9r215ehH",
+    "name": "重启",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "life"
+  },
+  {
+    "id": "0021bfg21IL79p",
+    "name": "消夏图",
+    "artists": [
+      "周深"
+    ],
+    "album": "消夏图",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "mid",
+    "theme": "nature",
+    "scene": "morning"
+  },
+  {
+    "id": "001Ms67n2CZw1q",
+    "name": "警报",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "mid",
+    "theme": "self"
+  },
+  {
+    "id": "0042wBEj27D3zK",
+    "name": "缝合",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "self"
+  },
+  {
+    "id": "003KAMkE38B4i6",
+    "name": "空壳",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "tender",
+    "energy": "low",
+    "theme": "love"
+  },
+  {
+    "id": "000zmMlz1J0bsy",
+    "name": "璀璨冒险人",
+    "artists": [
+      "周深"
+    ],
+    "album": "璀璨冒险人",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "high",
+    "theme": "journey",
+    "motif": "sea"
+  },
+  {
+    "id": "001EGnjy1qhO94",
+    "name": "没关系",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "healing",
+    "energy": "low",
+    "theme": "self"
+  },
+  {
+    "id": "0015sIpZ4CYA8X",
+    "name": "Wala li longla",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "high",
+    "theme": "self",
+    "motif": "star"
+  },
+  {
+    "id": "001IbstZ4bqMpD",
+    "name": "虚构",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "melancholy",
+    "energy": "low",
+    "theme": "love"
+  },
+  {
+    "id": "0047wVWr3JcjfC",
+    "name": "记忆商店",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "nostalgic",
+    "energy": "low",
+    "theme": "life",
+    "scene": "night"
+  },
+  {
+    "id": "000wXRGx2u2NJ8",
+    "name": "云裳羽衣曲",
+    "artists": [
+      "周深"
+    ],
+    "album": "云裳羽衣曲",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "longing",
+    "energy": "low",
+    "theme": "wuxia+love",
+    "scene": "morning",
+    "motif": "mountain"
+  },
+  {
+    "id": "000Im8GK2IurkU",
+    "name": "少管我",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "playful",
+    "energy": "mid",
+    "theme": "journey",
+    "motif": "city"
+  },
+  {
+    "id": "002qdxkv42Tpzb",
+    "name": "请我不改",
+    "artists": [
+      "周深"
+    ],
+    "album": "反深代词",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "self"
+  },
+  {
+    "id": "001LQ8ox0seA2B",
+    "name": "修星星的人",
+    "artists": [
+      "周深"
+    ],
+    "album": "修星星的人",
+    "duration": 0,
+    "pop": 80,
+    "year": null,
+    "alias": [],
+    "type": "studio",
+    "collab": "solo",
+    "mood": "hopeful",
+    "energy": "mid",
+    "theme": "life+journey",
+    "scene": "night",
+    "motif": "star"
+  }
+]
